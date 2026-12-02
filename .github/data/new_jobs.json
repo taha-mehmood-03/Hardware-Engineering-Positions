@@ -1,13 +1,35 @@
 [
   {
+    "job_title": "Lab Engineer II, Prime Air Vehicle Design, Modelling, & Test",
+    "employer_name": "Amazon",
+    "job_city": "Seattle",
+    "job_state": "WA",
+    "job_description": "hardware engineering job for the role Lab Engineer II, Prime Air Vehicle Design, Modelling, & Test at Seattle, WA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10618114/lab-engineer-ii-prime-air-vehicle-design-modelling-test",
+    "job_posted_at": "2026-12-01T18:54:40.717Z",
+    "job_posted_at_datetime_utc": "2026-12-01T18:54:40.717Z",
+    "id": "amazon-lab-engineer-ii-prime-air-vehicle-design-modelling-test-seattle"
+  },
+  {
+    "job_title": "Interdisciplinary Systems Engineer, AWS Ground Station; Antenna Provider Team (APT)",
+    "employer_name": "Amazon",
+    "job_city": "Denver",
+    "job_state": "CO",
+    "job_description": "hardware engineering job for the role Interdisciplinary Systems Engineer, AWS Ground Station; Antenna Provider Team (APT) at Denver, CO, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10617909/interdisciplinary-systems-engineer-aws-ground-station-antenna-provider-team-apt",
+    "job_posted_at": "2026-12-01T17:54:40.716Z",
+    "job_posted_at_datetime_utc": "2026-12-01T17:54:40.716Z",
+    "id": "amazon-interdisciplinary-systems-engineer-aws-ground-station-antenna-provider-team-apt-denver"
+  },
+  {
     "job_title": "Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast",
     "employer_name": "Amazon",
     "job_city": "Atlanta",
     "job_state": "GA",
     "job_description": "hardware engineering job for the role Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast at Atlanta, GA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
-    "job_posted_at": "2026-12-01T13:16:22.196Z",
-    "job_posted_at_datetime_utc": "2026-12-01T13:16:22.196Z",
+    "job_posted_at": "2026-12-01T14:54:40.717Z",
+    "job_posted_at_datetime_utc": "2026-12-01T14:54:40.717Z",
     "id": "amazon-data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast-atlanta"
   },
   {
@@ -17,9 +39,20 @@
     "job_state": "WA",
     "job_description": "hardware engineering job for the role Flight Director, Amazon LEO - Mission Operations at Redmond, WA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10615941/flight-director-amazon-leo-mission-operations",
-    "job_posted_at": "2026-11-30T21:16:22.196Z",
-    "job_posted_at_datetime_utc": "2026-11-30T21:16:22.196Z",
+    "job_posted_at": "2026-12-01T14:54:40.716Z",
+    "job_posted_at_datetime_utc": "2026-12-01T14:54:40.716Z",
     "id": "amazon-flight-director-amazon-leo-mission-operations-redmond"
+  },
+  {
+    "job_title": "Global Category Manager, Compute and Network, Electro-Mechanical Strategic Sourcing Team",
+    "employer_name": "Amazon",
+    "job_city": "N.reading",
+    "job_state": "MA",
+    "job_description": "hardware engineering job for the role Global Category Manager, Compute and Network, Electro-Mechanical Strategic Sourcing Team at N.reading, MA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10603864/global-category-manager-compute-and-network-electro-mechanical-strategic-sourcing-team",
+    "job_posted_at": "2026-11-30T14:54:40.717Z",
+    "job_posted_at_datetime_utc": "2026-11-30T14:54:40.717Z",
+    "id": "amazon-global-category-manager-compute-and-network-electro-mechanical-strategic-sourcing-team-n-reading"
   },
   {
     "job_title": "Data Center Infrastructure Engineer Intern, Summer 2027 - East",
@@ -28,8 +61,8 @@
     "job_state": "VA",
     "job_description": "hardware engineering job for the role Data Center Infrastructure Engineer Intern, Summer 2027 - East at Herndon, VA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east",
-    "job_posted_at": "2026-11-30T20:16:22.196Z",
-    "job_posted_at_datetime_utc": "2026-11-30T20:16:22.196Z",
+    "job_posted_at": "2026-11-30T14:54:40.717Z",
+    "job_posted_at_datetime_utc": "2026-11-30T14:54:40.717Z",
     "id": "amazon-data-center-infrastructure-engineer-intern-summer-2027-east-herndon"
   },
   {
@@ -39,8 +72,8 @@
     "job_state": "OR",
     "job_description": "hardware engineering job for the role Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast at Boardman, OR, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
-    "job_posted_at": "2026-11-30T20:16:22.196Z",
-    "job_posted_at_datetime_utc": "2026-11-30T20:16:22.196Z",
+    "job_posted_at": "2026-11-30T14:54:40.717Z",
+    "job_posted_at_datetime_utc": "2026-11-30T14:54:40.717Z",
     "id": "amazon-data-center-infrastructure-engineer-intern-summer-2027-west-coast-boardman"
   },
   {
@@ -50,211 +83,49 @@
     "job_state": "CA",
     "job_description": "hardware engineering job for the role Hardware Development Engineer Intern, Summer 2027 at Hawthorne, CA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10578090/hardware-development-engineer-intern-summer-2027",
-    "job_posted_at": "2026-11-30T18:16:22.196Z",
-    "job_posted_at_datetime_utc": "2026-11-30T18:16:22.196Z",
+    "job_posted_at": "2026-11-30T14:54:40.716Z",
+    "job_posted_at_datetime_utc": "2026-11-30T14:54:40.716Z",
     "id": "amazon-hardware-development-engineer-intern-summer-2027-hawthorne"
   },
   {
-    "job_title": "Global Category Manager, Compute and Network, Electro-Mechanical Strategic Sourcing Team",
-    "employer_name": "Amazon",
-    "job_city": "N.reading",
-    "job_state": "MA",
-    "job_description": "hardware engineering job for the role Global Category Manager, Compute and Network, Electro-Mechanical Strategic Sourcing Team at N.reading, MA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10603864/global-category-manager-compute-and-network-electro-mechanical-strategic-sourcing-team",
-    "job_posted_at": "2026-11-30T17:16:22.196Z",
-    "job_posted_at_datetime_utc": "2026-11-30T17:16:22.196Z",
-    "id": "amazon-global-category-manager-compute-and-network-electro-mechanical-strategic-sourcing-team-n-reading"
-  },
-  {
-    "job_title": "Electrical and Control Design Engineer, OneMHS - Electrical and Control Engineering, Arch and Design",
-    "employer_name": "Amazon",
-    "job_city": "Atlanta",
-    "job_state": "GA",
-    "job_description": "hardware engineering job for the role Electrical and Control Design Engineer, OneMHS - Electrical and Control Engineering, Arch and Design at Atlanta, GA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10476812/electrical-and-control-design-engineer-onemhs-electrical-and-control-engineering-arch-and-design",
-    "job_posted_at": "2026-11-25T17:16:22.196Z",
-    "job_posted_at_datetime_utc": "2026-11-25T17:16:22.196Z",
-    "id": "amazon-electrical-and-control-design-engineer-onemhs-electrical-and-control-engineering-arch-and-design-atlanta"
+    "employer_name": "Arm",
+    "job_title": "C-Suite IT Technical Support Engineer Manager",
+    "job_city": "San Jose",
+    "job_state": "California",
+    "job_posted_at": "Recently",
+    "job_description": "Hardware Engineering job for the role C-Suite IT Technical Support Engineer Manager at San Jose, California",
+    "job_apply_link": "https://careers.arm.com/job/san-jose/c-suite-it-technical-support-engineer-manager/33099/103739211408",
+    "id": "arm-c-suite-it-technical-support-engineer-manager-san-jose"
   },
   {
     "employer_name": "Arm",
-    "job_title": "Software Engineer - QA",
-    "job_city": "Bristol",
-    "job_state": "United Kingdom",
+    "job_title": "Layout Designer",
+    "job_city": "Austin",
+    "job_state": "Texas",
     "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Staff Software Engineer - QA at Bristol, United Kingdom",
-    "job_apply_link": "https://careers.arm.com/job/bristol/staff-software-engineer-qa/33099/102645905568",
-    "id": "arm-software-engineer-qa-bristol"
+    "job_description": "Hardware Engineering job for the role Layout Designer at Austin, Texas",
+    "job_apply_link": "https://careers.arm.com/job/austin/layout-designer/33099/104057300592",
+    "id": "arm-layout-designer-austin"
   },
   {
-    "employer_name": "IBM",
-    "job_title": "Signal and Power Integrity and First-Level Chip Packaging/System Hardware Developer Engineer",
-    "job_city": "ROCHESTER",
-    "job_state": "US",
+    "employer_name": "Arm",
+    "job_title": "Director, Security Strategy, Risk & Transformation",
+    "job_city": "Austin",
+    "job_state": "Texas",
     "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Signal and Power Integrity and First-Level Chip Packaging/System Hardware Developer Engineer at ProfessionalROCHESTER, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=144870&source=WEB_Search_NA",
-    "id": "ibm-signal-and-power-integrity-and-first-level-chip-packaging-system-hardware-developer-engineer-rochester"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "AI Mission Integration Engineer (TS/SCI FSP)",
-    "job_city": "Chantilly",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role AI Mission Integration Engineer (TS/SCI FSP) at ProfessionalChantilly, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147373&source=WEB_Search_NA",
-    "id": "ibm-ai-mission-integration-engineer-ts-sci-fsp-chantilly"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Director of Alliances - Snowflake",
-    "job_city": "Multiple Cities",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Director of Alliances - Snowflake at ProfessionalMultiple Cities",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146448&source=WEB_Search_NA",
-    "id": "ibm-director-of-alliances-snowflake-multiple-cities"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Application Developer-Mobile",
-    "job_city": "Dallas",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Application Developer-Mobile at ProfessionalDallas, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=143959&source=WEB_Search_NA",
-    "id": "ibm-application-developer-mobile-dallas"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Research Scientist – High Performance Computing (TS/SCI with Full Scope Poly)",
-    "job_city": "Annapolis Junction",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Research Scientist – High Performance Computing (TS/SCI with Full Scope Poly) at ProfessionalAnnapolis Junction, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142937&source=WEB_Search_NA",
-    "id": "ibm-research-scientist-high-performance-computing-ts-sci-with-full-scope-poly-annapolis-junction"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Sr Research Scientist – High Performance Computing (TS/SCI with Full Scope Poly)",
-    "job_city": "Annapolis Junction",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Sr Research Scientist – High Performance Computing (TS/SCI with Full Scope Poly) at ProfessionalAnnapolis Junction, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142935&source=WEB_Search_NA",
-    "id": "ibm-sr-research-scientist-high-performance-computing-ts-sci-with-full-scope-poly-annapolis-junction"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Application Developer-Oracle Middleware",
-    "job_city": "Dallas",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Application Developer-Oracle Middleware at ProfessionalDallas, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=144966&source=WEB_Search_NA",
-    "id": "ibm-application-developer-oracle-middleware-dallas"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Application Architect",
-    "job_city": "No City",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Application Architect at ProfessionalNo City, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=144262&source=WEB_Search_NA",
-    "id": "ibm-application-architect-no-city"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Application Developer-SAP ABAP HANA",
-    "job_city": "San Francisco",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Application Developer-SAP ABAP HANA at ProfessionalSan Francisco, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=145206&source=WEB_Search_NA",
-    "id": "ibm-application-developer-sap-abap-hana-san-francisco"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Application Developer-SAP ABAP HANA",
-    "job_city": "WASHINGTON",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Application Developer-SAP ABAP HANA at ProfessionalWASHINGTON, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147041&source=WEB_Search_NA",
-    "id": "ibm-application-developer-sap-abap-hana-washington"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Application Developer-Java & Web Technologies",
-    "job_city": "Bellevue",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Application Developer-Java & Web Technologies at ProfessionalBellevue, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=144989&source=WEB_Search_NA",
-    "id": "ibm-application-developer-java-web-technologies-bellevue"
+    "job_description": "Hardware Engineering job for the role Director, Security Strategy, Risk & Transformation at Austin, Texas",
+    "job_apply_link": "https://careers.arm.com/job/austin/director-security-strategy-risk-and-transformation/33099/104078871200",
+    "id": "arm-director-security-strategy-risk-transformation-austin"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Field Service Operations Manager — Data Center Division",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Field Service Operations Manager — Data Center Division at Available in one of 54 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049611/Field-Service-Operations-Manager-—-Data-Center-Division",
-    "id": "abb-field-service-operations-manager-data-center-division-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Gas Insulated Switchgear Commissioning Engineer",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 day ago",
-    "job_description": "hardware engineering job for the role Gas Insulated Switchgear Commissioning Engineer at Available in one of 52 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049613/Gas-Insulated-Switchgear-Commissioning-Engineer",
-    "id": "abb-gas-insulated-switchgear-commissioning-engineer-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Force Measurement Sales Specialist - Midwest",
+    "job_title": "Senior PLC Field Service Technician – Data Center Power Systems",
     "job_city": "Multiple",
     "job_state": "Various",
     "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Force Measurement Sales Specialist - Midwest at Available in one of 5 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049757/Force-Measurement-Sales-Specialist-Midwest",
-    "id": "abb-force-measurement-sales-specialist-midwest-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "VFD Support Specialist",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role VFD Support Specialist II at Available in one of 43 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045059/VFD-Support-Specialist-II",
-    "id": "abb-vfd-support-specialist-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Data Center COE Project Specialist",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Data Center COE Project Specialist at Available in one of 11 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049608/Data-Center-COE-Project-Specialist",
-    "id": "abb-data-center-coe-project-specialist-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Sales Development Leader - Midwest",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Sales Development Leader - Midwest at Available in one of 7 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00050993/Sales-Development-Leader-Midwest",
-    "id": "abb-sales-development-leader-midwest-multiple"
+    "job_description": "hardware engineering job for the role Senior PLC Field Service Technician – Data Center Power Systems at Available in one of 26 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00049351/Senior-PLC-Field-Service-Technician-Data-Center-Power-Systems",
+    "id": "abb-senior-plc-field-service-technician-data-center-power-systems-multiple"
   },
   {
     "employer_name": "ABB",
@@ -278,13 +149,13 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Channel Application Engineer",
+    "job_title": "Business Development Manager, Transformers",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Channel Application Engineer at Available in one of 7 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045720/Channel-Application-Engineer",
-    "id": "abb-channel-application-engineer-multiple"
+    "job_posted_at": "1 day ago",
+    "job_description": "hardware engineering job for the role Business Development Manager, Transformers at Available in one of 184 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054688/Business-Development-Manager-Transformers",
+    "id": "abb-business-development-manager-transformers-multiple"
   },
   {
     "employer_name": "ABB",
@@ -298,33 +169,83 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "MV Final - Production Operator - 3rd Shift",
-    "job_city": "Pinetops",
-    "job_state": "North Carolina",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role MV Final - Production Operator - 3rd Shift at Pinetops, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052051/MV-Final-Production-Operator-3rd-Shift",
-    "id": "abb-mv-final-production-operator-3rd-shift-pinetops"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "PLC Programming Specialist",
-    "job_city": "Ormond Beach",
-    "job_state": "Florida",
-    "job_posted_at": "1 years ago",
-    "job_description": "hardware engineering job for the role PLC Programming Specialist at Ormond Beach, Florida, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/96941112/PLC-Programming-Specialist",
-    "id": "abb-plc-programming-specialist-ormond-beach"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Area Sales Manager - OEM",
+    "job_title": "Field Service Operations Manager — Data Center Division",
     "job_city": "Multiple",
     "job_state": "Various",
     "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Area Sales Manager - OEM at Available in one of 3 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052367/Area-Sales-Manager-OEM",
-    "id": "abb-area-sales-manager-oem-multiple"
+    "job_description": "hardware engineering job for the role Field Service Operations Manager — Data Center Division at Available in one of 54 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00049611/Field-Service-Operations-Manager-—-Data-Center-Division",
+    "id": "abb-field-service-operations-manager-data-center-division-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Gas Insulated Switchgear Commissioning Engineer",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 days ago",
+    "job_description": "hardware engineering job for the role Gas Insulated Switchgear Commissioning Engineer at Available in one of 52 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00049613/Gas-Insulated-Switchgear-Commissioning-Engineer",
+    "id": "abb-gas-insulated-switchgear-commissioning-engineer-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Nuclear Qualification Coordinator",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role Nuclear Qualification Coordinator at Available in one of 8 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00049361/Nuclear-Qualification-Coordinator",
+    "id": "abb-nuclear-qualification-coordinator-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "VFD Support Specialist",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "1 week ago",
+    "job_description": "hardware engineering job for the role VFD Support Specialist II at Available in one of 43 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045059/VFD-Support-Specialist-II",
+    "id": "abb-vfd-support-specialist-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Associate Field Service Technician",
+    "job_city": "Remote",
+    "job_state": "United States of America",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role Associate Field Service Technician at Remote, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052520/Associate-Field-Service-Technician",
+    "id": "abb-associate-field-service-technician-remote"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Drives Field Service Technician-WI",
+    "job_city": "Remote",
+    "job_state": "United States of America",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role Drives Field Service Technician-WI at Remote, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045462/Drives-Field-Service-Technician-WI",
+    "id": "abb-drives-field-service-technician-wi-remote"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Senior Project Engineer",
+    "job_city": "Houston",
+    "job_state": "Texas",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Senior Project Engineer at Houston, Texas, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00048563/Senior-Project-Engineer",
+    "id": "abb-senior-project-engineer-houston"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Business Development Manager - Southwest",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "1 week ago",
+    "job_description": "hardware engineering job for the role Business Development Manager - Southwest at Available in one of 4 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00042997/Business-Development-Manager-Southwest",
+    "id": "abb-business-development-manager-southwest-multiple"
   },
   {
     "employer_name": "ABB",
@@ -341,7 +262,7 @@
     "job_title": "R&D Hardware Developer (f/m/d) – Functional Safety & Embedded Systems",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "hardware engineering job for the role R&D Hardware Developer (f/m/d) – Functional Safety & Embedded Systems at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054882/R-D-Hardware-Developer-f-m-d-Functional-Safety-Embedded-Systems",
     "id": "abb-r-d-hardware-developer-f-m-d-functional-safety-embedded-systems-multiple"
@@ -351,7 +272,7 @@
     "job_title": "Internship in Mechanical Engineering R&D f/m/d (80-100%)",
     "job_city": "Untersiggenthal",
     "job_state": "Aargau",
-    "job_posted_at": "4 days ago",
+    "job_posted_at": "5 days ago",
     "job_description": "hardware engineering job for the role Internship in Mechanical Engineering R&D f/m/d (80-100%) at Untersiggenthal, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054674/Internship-in-Mechanical-Engineering-R-D-f-m-d-80-100",
     "id": "abb-internship-in-mechanical-engineering-r-d-f-m-d-80-100-untersiggenthal"
@@ -371,7 +292,7 @@
     "job_title": "Electronic Engineer 电子研发工程师 (SSCB方向）",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "Today",
+    "job_posted_at": "1 day ago",
     "job_description": "hardware engineering job for the role Electronic Engineer 电子研发工程师 (SSCB方向） at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052090/Electronic-Engineer-电子研发工程师-SSCB方向）",
     "id": "abb-electronic-engineer-sscb-multiple"
@@ -391,7 +312,7 @@
     "job_title": "Robotics Technical IT/ IS Support Specialist",
     "job_city": "Sesto San Giovanni",
     "job_state": "Milano",
-    "job_posted_at": "5 days ago",
+    "job_posted_at": "6 days ago",
     "job_description": "hardware engineering job for the role Robotics Technical IT/ IS Support Specialist at Sesto San Giovanni, Milano, Italy",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052443/Robotics-Technical-IT-IS-Support-Specialist",
     "id": "abb-robotics-technical-it-is-support-specialist-sesto-san-giovanni"
@@ -401,7 +322,7 @@
     "job_title": "R&D Engineer - Hardware",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
+    "job_posted_at": "3 weeks ago",
     "job_description": "hardware engineering job for the role R&D Engineer - Hardware at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052088/R-D-Engineer-Hardware",
     "id": "abb-r-d-engineer-hardware-multiple"
@@ -411,7 +332,7 @@
     "job_title": "AI Software Engineer Intern",
     "job_city": "Shanghai",
     "job_state": "Shanghai",
-    "job_posted_at": "5 days ago",
+    "job_posted_at": "6 days ago",
     "job_description": "hardware engineering job for the role AI Software Engineer Intern at Shanghai, Shanghai, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052857/AI-Software-Engineer-Intern",
     "id": "abb-ai-software-engineer-intern-shanghai"
@@ -431,27 +352,17 @@
     "job_title": "R&D Hardware Developer Power Electronics (f/m/d) for Mechatronic Systems",
     "job_city": "Eggelsberg",
     "job_state": "Upper Austria",
-    "job_posted_at": "6 days ago",
+    "job_posted_at": "1 week ago",
     "job_description": "hardware engineering job for the role R&D Hardware Developer Power Electronics (f/m/d) for Mechatronic Systems at Eggelsberg, Upper Austria, Austria",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052306/R-D-Hardware-Developer-Power-Electronics-f-m-d-for-Mechatronic-Systems",
     "id": "abb-r-d-hardware-developer-power-electronics-f-m-d-for-mechatronic-systems-eggelsberg"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Power Electronic Engineer SSCB Platform",
-    "job_city": "Bergamo",
-    "job_state": "Bergamo",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Power Electronic Engineer SSCB Platform at Bergamo, Bergamo, Italy",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045695/Power-Electronic-Engineer-SSCB-Platform",
-    "id": "abb-power-electronic-engineer-sscb-platform-bergamo"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "R&D Senior Hardware Engineer (80 - 100%)  f/m/d",
     "job_city": "Quartino",
     "job_state": "Ticino",
-    "job_posted_at": "Today",
+    "job_posted_at": "1 day ago",
     "job_description": "hardware engineering job for the role R&D Senior Hardware Engineer (80 - 100%)  f/m/d at Quartino, Ticino, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00045269/R-D-Senior-Hardware-Engineer-80-100-f-m-d",
     "id": "abb-r-d-senior-hardware-engineer-80-100-f-m-d-quartino"
@@ -461,7 +372,7 @@
     "job_title": "Sales Specialist",
     "job_city": "Wuhan",
     "job_state": "Hubei",
-    "job_posted_at": "6 days ago",
+    "job_posted_at": "1 week ago",
     "job_description": "hardware engineering job for the role Sales Specialist at Wuhan, Hubei, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053246/Sales-Specialist",
     "id": "abb-sales-specialist-wuhan"
@@ -471,7 +382,7 @@
     "job_title": "(80 - 100%) R&D Engineer – Product Lifecycle, Quality & Compliance",
     "job_city": "Untersiggenthal",
     "job_state": "Aargau",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "hardware engineering job for the role (80 - 100%) R&D Engineer – Product Lifecycle, Quality & Compliance at Untersiggenthal, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053692/-80-100-R-D-Engineer-Product-Lifecycle-Quality-Compliance",
     "id": "abb-80-100-r-d-engineer-product-lifecycle-quality-compliance-untersiggenthal"
@@ -501,7 +412,7 @@
     "job_title": "Project Engineer",
     "job_city": "Zagreb",
     "job_state": "Grad Zagreb",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "hardware engineering job for the role Project Engineer at Zagreb, Grad Zagreb, Croatia",
     "job_apply_link": "https://careers.abb/global/en/job/JR00043146/Project-Engineer",
     "id": "abb-project-engineer-zagreb"
@@ -521,7 +432,7 @@
     "job_title": "R&D Firmware Engineer",
     "job_city": "Dundalk",
     "job_state": "Louth",
-    "job_posted_at": "1 week ago",
+    "job_posted_at": "2 weeks ago",
     "job_description": "hardware engineering job for the role R&D Firmware Engineer at Dundalk, Louth, Ireland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00046778/R-D-Firmware-Engineer",
     "id": "abb-r-d-firmware-engineer-dundalk"
@@ -551,7 +462,7 @@
     "job_title": "Account Manager to B&R Industrial Automation",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "5 days ago",
+    "job_posted_at": "6 days ago",
     "job_description": "hardware engineering job for the role Account Manager to B&R Industrial Automation at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052888/Account-Manager-to-B-R-Industrial-Automation",
     "id": "abb-account-manager-to-b-r-industrial-automation-multiple"
@@ -601,7 +512,7 @@
     "job_title": "R&D Engineer (f/m/d) 80-100%",
     "job_city": "Quartino",
     "job_state": "Ticino",
-    "job_posted_at": "Today",
+    "job_posted_at": "1 day ago",
     "job_description": "hardware engineering job for the role R&D Engineer (f/m/d) 80-100% at Quartino, Ticino, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00046744/R-D-Engineer-f-m-d-80-100",
     "id": "abb-r-d-engineer-f-m-d-80-100-quartino"
@@ -611,17 +522,27 @@
     "job_title": "IS Technology Specialist / Focus SAP (f/m/d)",
     "job_city": "Sasbach",
     "job_state": "Baden-Wurttemberg",
-    "job_posted_at": "2 weeks ago",
+    "job_posted_at": "3 weeks ago",
     "job_description": "hardware engineering job for the role IS Technology Specialist / Focus SAP (f/m/d) at Sasbach, Baden-Wurttemberg, Germany",
     "job_apply_link": "https://careers.abb/global/en/job/JR00035647/IS-Technology-Specialist-Focus-SAP-f-m-d",
     "id": "abb-is-technology-specialist-focus-sap-f-m-d-sasbach"
   },
   {
     "employer_name": "ABB",
+    "job_title": "R&D Engineer",
+    "job_city": "Napier",
+    "job_state": "Hawke's Bay",
+    "job_posted_at": "Today",
+    "job_description": "hardware engineering job for the role R&D Engineer at Napier, Hawke's Bay, New Zealand",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00044487/R-D-Engineer",
+    "id": "abb-r-d-engineer-napier"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Junior Test Engineer",
     "job_city": "Estonia",
     "job_state": "Estonia",
-    "job_posted_at": "4 days ago",
+    "job_posted_at": "5 days ago",
     "job_description": "hardware engineering job for the role Junior Test Engineer at Estonia",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054281/Junior-Test-Engineer",
     "id": "abb-junior-test-engineer-estonia"
@@ -651,7 +572,7 @@
     "job_title": "Technical Support and Operations Manager for Europe",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "6 days ago",
+    "job_posted_at": "1 week ago",
     "job_description": "hardware engineering job for the role Technical Support and Operations Manager for Europe at Available in one of 5 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053792/Technical-Support-and-Operations-Manager-for-Europe",
     "id": "abb-technical-support-and-operations-manager-for-europe-multiple"
@@ -661,7 +582,7 @@
     "job_title": "Electronic Hardware Engineer",
     "job_city": "Bergamo",
     "job_state": "Bergamo",
-    "job_posted_at": "Today",
+    "job_posted_at": "1 day ago",
     "job_description": "hardware engineering job for the role Electronic Hardware Engineer at Bergamo, Bergamo, Italy",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053664/Electronic-Hardware-Engineer",
     "id": "abb-electronic-hardware-engineer-bergamo"
@@ -671,7 +592,7 @@
     "job_title": "Scientist - Power Electronic Converters (80-100%)  All genders",
     "job_city": "Baden-Daettwil",
     "job_state": "Aargau",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "hardware engineering job for the role Scientist - Power Electronic Converters (80-100%)  All genders at Baden-Daettwil, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053510/Scientist-Power-Electronic-Converters-80-100-All-genders",
     "id": "abb-scientist-power-electronic-converters-80-100-all-genders-baden-daettwil"
@@ -681,37 +602,17 @@
     "job_title": "Scientist (Senior) Power Electronic Converters 80-100% (f/m/d)",
     "job_city": "Baden-Daettwil",
     "job_state": "Aargau",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "hardware engineering job for the role Scientist (Senior) Power Electronic Converters 80-100% (f/m/d) at Baden-Daettwil, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00036947/Scientist-Senior-Power-Electronic-Converters-80-100-f-m-d",
     "id": "abb-scientist-senior-power-electronic-converters-80-100-f-m-d-baden-daettwil"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Automation IT/OT Infrastructure Engineer",
-    "job_city": "Santiago",
-    "job_state": "Region Metropolitana de Santiago",
-    "job_posted_at": "4 weeks ago",
-    "job_description": "hardware engineering job for the role Automation IT/OT Infrastructure Engineer at Santiago, Region Metropolitana de Santiago, Chile",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00050764/Automation-IT-OT-Infrastructure-Engineer",
-    "id": "abb-automation-it-ot-infrastructure-engineer-santiago"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Quality Technician (80-100%)",
-    "job_city": "Quartino",
-    "job_state": "Ticino",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Quality Technician (80-100%) at Quartino, Ticino, Switzerland",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053415/Quality-Technician-80-100",
-    "id": "abb-quality-technician-80-100-quartino"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "(80 - 100%) Lead DC-DC Converter System Design",
     "job_city": "Baden-Daettwil",
     "job_state": "Aargau",
-    "job_posted_at": "6 days ago",
+    "job_posted_at": "1 week ago",
     "job_description": "hardware engineering job for the role (80 - 100%) Lead DC-DC Converter System Design at Baden-Daettwil, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00050739/-80-100-Lead-DC-DC-Converter-System-Design",
     "id": "abb-80-100-lead-dc-dc-converter-system-design-baden-daettwil"
@@ -738,16 +639,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Senior Power Electronics Engineer",
-    "job_city": "Bergamo",
-    "job_state": "Bergamo",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Senior Power Electronics Engineer at Bergamo, Bergamo, Italy",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00043827/Senior-Power-Electronics-Engineer",
-    "id": "abb-senior-power-electronics-engineer-bergamo"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Robotics Commissioning Engineer",
     "job_city": "Sant Quirze del Valles",
     "job_state": "Barcelona",
@@ -771,7 +662,7 @@
     "job_title": "Master Thesis Work - Industrializing e-SBOM Traceability across DevOps, Windchill and Product Lifecycle Systems",
     "job_city": "Malmo",
     "job_state": "Skane County",
-    "job_posted_at": "2 weeks ago",
+    "job_posted_at": "3 weeks ago",
     "job_description": "hardware engineering job for the role Master Thesis Work - Industrializing e-SBOM Traceability across DevOps, Windchill and Product Lifecycle Systems at Malmo, Skane County, Sweden",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053120/Master-Thesis-Work-Industrializing-e-SBOM-Traceability-across-DevOps-Windchill-and-Product-Lifecycle-Systems",
     "id": "abb-master-thesis-work-industrializing-e-sbom-traceability-across-devops-windchill-and-product-lifecycle-systems-malmo"
@@ -781,7 +672,7 @@
     "job_title": "Master Thesis Work - Local Virtual CMDB for e-SBOM and Release Traceability",
     "job_city": "Malmo",
     "job_state": "Skane County",
-    "job_posted_at": "2 weeks ago",
+    "job_posted_at": "3 weeks ago",
     "job_description": "hardware engineering job for the role Master Thesis Work - Local Virtual CMDB for e-SBOM and Release Traceability at Malmo, Skane County, Sweden",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053119/Master-Thesis-Work-Local-Virtual-CMDB-for-e-SBOM-and-Release-Traceability",
     "id": "abb-master-thesis-work-local-virtual-cmdb-for-e-sbom-and-release-traceability-malmo"
@@ -795,5 +686,15 @@
     "job_description": "hardware engineering job for the role 供应商质量经理 at Beijing, Beijing, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00046607/供应商质量经理",
     "id": "abb--beijing"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Area Sales Manager - OEM",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Area Sales Manager - OEM at Available in one of 3 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052367/Area-Sales-Manager-OEM",
+    "id": "abb-area-sales-manager-oem-multiple"
   }
 ]
