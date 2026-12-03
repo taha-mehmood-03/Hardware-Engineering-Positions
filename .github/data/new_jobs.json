@@ -1,25 +1,69 @@
 [
   {
-    "job_title": "Lab Engineer II, Prime Air Vehicle Design, Modelling, & Test",
+    "job_title": "Data Center Infrastructure Engineer Intern, Summer 2027 - East",
+    "employer_name": "Amazon",
+    "job_city": "Herndon",
+    "job_state": "VA",
+    "job_description": "hardware engineering job for the role Data Center Infrastructure Engineer Intern, Summer 2027 - East at Herndon, VA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east",
+    "job_posted_at": "2026-12-03T16:02:16.671Z",
+    "job_posted_at_datetime_utc": "2026-12-03T16:02:16.671Z",
+    "id": "amazon-data-center-infrastructure-engineer-intern-summer-2027-east-herndon"
+  },
+  {
+    "job_title": "PCB Design Engineer, Prime Air",
     "employer_name": "Amazon",
     "job_city": "Seattle",
     "job_state": "WA",
-    "job_description": "hardware engineering job for the role Lab Engineer II, Prime Air Vehicle Design, Modelling, & Test at Seattle, WA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10618114/lab-engineer-ii-prime-air-vehicle-design-modelling-test",
-    "job_posted_at": "2026-12-01T18:54:40.717Z",
-    "job_posted_at_datetime_utc": "2026-12-01T18:54:40.717Z",
-    "id": "amazon-lab-engineer-ii-prime-air-vehicle-design-modelling-test-seattle"
+    "job_description": "hardware engineering job for the role PCB Design Engineer, Prime Air at Seattle, WA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10619387/pcb-design-engineer-prime-air",
+    "job_posted_at": "2026-12-03T04:02:16.671Z",
+    "job_posted_at_datetime_utc": "2026-12-03T04:02:16.671Z",
+    "id": "amazon-pcb-design-engineer-prime-air-seattle"
   },
   {
-    "job_title": "Interdisciplinary Systems Engineer, AWS Ground Station; Antenna Provider Team (APT)",
+    "job_title": "Cloud Hardware Dev Engineer, Annapurna Labs - Server & Rack Delivery - Trainium",
     "employer_name": "Amazon",
-    "job_city": "Denver",
-    "job_state": "CO",
-    "job_description": "hardware engineering job for the role Interdisciplinary Systems Engineer, AWS Ground Station; Antenna Provider Team (APT) at Denver, CO, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10617909/interdisciplinary-systems-engineer-aws-ground-station-antenna-provider-team-apt",
-    "job_posted_at": "2026-12-01T17:54:40.716Z",
-    "job_posted_at_datetime_utc": "2026-12-01T17:54:40.716Z",
-    "id": "amazon-interdisciplinary-systems-engineer-aws-ground-station-antenna-provider-team-apt-denver"
+    "job_city": "Austin",
+    "job_state": "TX",
+    "job_description": "hardware engineering job for the role Cloud Hardware Dev Engineer, Annapurna Labs - Server & Rack Delivery - Trainium at Austin, TX, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10595788/cloud-hardware-dev-engineer-annapurna-labs-server-rack-delivery-trainium",
+    "job_posted_at": "2026-12-02T22:02:16.671Z",
+    "job_posted_at_datetime_utc": "2026-12-02T22:02:16.671Z",
+    "id": "amazon-cloud-hardware-dev-engineer-annapurna-labs-server-rack-delivery-trainium-austin"
+  },
+  {
+    "job_title": "Systems Development Engineer II, Perception Manufacturing Test, Prime Air, Prime Air Hardware Development",
+    "employer_name": "Amazon",
+    "job_city": "Seattle",
+    "job_state": "WA",
+    "job_description": "hardware engineering job for the role Systems Development Engineer II, Perception Manufacturing Test, Prime Air, Prime Air Hardware Development at Seattle, WA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10619502/systems-development-engineer-ii-perception-manufacturing-test-prime-air-prime-air-hardware-development",
+    "job_posted_at": "2026-12-02T21:02:16.671Z",
+    "job_posted_at_datetime_utc": "2026-12-02T21:02:16.671Z",
+    "id": "amazon-systems-development-engineer-ii-perception-manufacturing-test-prime-air-prime-air-hardware-development-seattle"
+  },
+  {
+    "job_title": "Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast",
+    "employer_name": "Amazon",
+    "job_city": "Boardman",
+    "job_state": "OR",
+    "job_description": "hardware engineering job for the role Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast at Boardman, OR, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
+    "job_posted_at": "2026-12-02T20:02:16.671Z",
+    "job_posted_at_datetime_utc": "2026-12-02T20:02:16.671Z",
+    "id": "amazon-data-center-infrastructure-engineer-intern-summer-2027-west-coast-boardman"
+  },
+  {
+    "job_title": "Drone Battery Pack Design Engineer II, Prime Air",
+    "employer_name": "Amazon",
+    "job_city": "Seattle",
+    "job_state": "WA",
+    "job_description": "hardware engineering job for the role Drone Battery Pack Design Engineer II, Prime Air at Seattle, WA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10603974/drone-battery-pack-design-engineer-ii-prime-air",
+    "job_posted_at": "2026-12-02T17:02:16.671Z",
+    "job_posted_at_datetime_utc": "2026-12-02T17:02:16.671Z",
+    "id": "amazon-drone-battery-pack-design-engineer-ii-prime-air-seattle"
   },
   {
     "job_title": "Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast",
@@ -28,9 +72,31 @@
     "job_state": "GA",
     "job_description": "hardware engineering job for the role Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast at Atlanta, GA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
-    "job_posted_at": "2026-12-01T14:54:40.717Z",
-    "job_posted_at_datetime_utc": "2026-12-01T14:54:40.717Z",
+    "job_posted_at": "2026-12-01T17:02:16.671Z",
+    "job_posted_at_datetime_utc": "2026-12-01T17:02:16.671Z",
     "id": "amazon-data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast-atlanta"
+  },
+  {
+    "job_title": "Interdisciplinary Systems Engineer, AWS Ground Station; Antenna Provider Team (APT)",
+    "employer_name": "Amazon",
+    "job_city": "Denver",
+    "job_state": "CO",
+    "job_description": "hardware engineering job for the role Interdisciplinary Systems Engineer, AWS Ground Station; Antenna Provider Team (APT) at Denver, CO, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10617909/interdisciplinary-systems-engineer-aws-ground-station-antenna-provider-team-apt",
+    "job_posted_at": "2026-12-01T17:02:16.670Z",
+    "job_posted_at_datetime_utc": "2026-12-01T17:02:16.670Z",
+    "id": "amazon-interdisciplinary-systems-engineer-aws-ground-station-antenna-provider-team-apt-denver"
+  },
+  {
+    "job_title": "Hardware Development Engineer Intern, Summer 2027",
+    "employer_name": "Amazon",
+    "job_city": "Hawthorne",
+    "job_state": "CA",
+    "job_description": "hardware engineering job for the role Hardware Development Engineer Intern, Summer 2027 at Hawthorne, CA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10578090/hardware-development-engineer-intern-summer-2027",
+    "job_posted_at": "2026-11-30T17:02:16.671Z",
+    "job_posted_at_datetime_utc": "2026-11-30T17:02:16.671Z",
+    "id": "amazon-hardware-development-engineer-intern-summer-2027-hawthorne"
   },
   {
     "job_title": "Flight Director, Amazon LEO - Mission Operations",
@@ -39,8 +105,8 @@
     "job_state": "WA",
     "job_description": "hardware engineering job for the role Flight Director, Amazon LEO - Mission Operations at Redmond, WA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10615941/flight-director-amazon-leo-mission-operations",
-    "job_posted_at": "2026-12-01T14:54:40.716Z",
-    "job_posted_at_datetime_utc": "2026-12-01T14:54:40.716Z",
+    "job_posted_at": "2026-11-30T17:02:16.671Z",
+    "job_posted_at_datetime_utc": "2026-11-30T17:02:16.671Z",
     "id": "amazon-flight-director-amazon-leo-mission-operations-redmond"
   },
   {
@@ -50,82 +116,19 @@
     "job_state": "MA",
     "job_description": "hardware engineering job for the role Global Category Manager, Compute and Network, Electro-Mechanical Strategic Sourcing Team at N.reading, MA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10603864/global-category-manager-compute-and-network-electro-mechanical-strategic-sourcing-team",
-    "job_posted_at": "2026-11-30T14:54:40.717Z",
-    "job_posted_at_datetime_utc": "2026-11-30T14:54:40.717Z",
+    "job_posted_at": "2026-11-30T17:02:16.671Z",
+    "job_posted_at_datetime_utc": "2026-11-30T17:02:16.671Z",
     "id": "amazon-global-category-manager-compute-and-network-electro-mechanical-strategic-sourcing-team-n-reading"
   },
   {
-    "job_title": "Data Center Infrastructure Engineer Intern, Summer 2027 - East",
-    "employer_name": "Amazon",
-    "job_city": "Herndon",
-    "job_state": "VA",
-    "job_description": "hardware engineering job for the role Data Center Infrastructure Engineer Intern, Summer 2027 - East at Herndon, VA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east",
-    "job_posted_at": "2026-11-30T14:54:40.717Z",
-    "job_posted_at_datetime_utc": "2026-11-30T14:54:40.717Z",
-    "id": "amazon-data-center-infrastructure-engineer-intern-summer-2027-east-herndon"
-  },
-  {
-    "job_title": "Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast",
-    "employer_name": "Amazon",
-    "job_city": "Boardman",
-    "job_state": "OR",
-    "job_description": "hardware engineering job for the role Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast at Boardman, OR, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
-    "job_posted_at": "2026-11-30T14:54:40.717Z",
-    "job_posted_at_datetime_utc": "2026-11-30T14:54:40.717Z",
-    "id": "amazon-data-center-infrastructure-engineer-intern-summer-2027-west-coast-boardman"
-  },
-  {
-    "job_title": "Hardware Development Engineer Intern, Summer 2027",
-    "employer_name": "Amazon",
-    "job_city": "Hawthorne",
-    "job_state": "CA",
-    "job_description": "hardware engineering job for the role Hardware Development Engineer Intern, Summer 2027 at Hawthorne, CA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10578090/hardware-development-engineer-intern-summer-2027",
-    "job_posted_at": "2026-11-30T14:54:40.716Z",
-    "job_posted_at_datetime_utc": "2026-11-30T14:54:40.716Z",
-    "id": "amazon-hardware-development-engineer-intern-summer-2027-hawthorne"
-  },
-  {
     "employer_name": "Arm",
-    "job_title": "C-Suite IT Technical Support Engineer Manager",
-    "job_city": "San Jose",
-    "job_state": "California",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role C-Suite IT Technical Support Engineer Manager at San Jose, California",
-    "job_apply_link": "https://careers.arm.com/job/san-jose/c-suite-it-technical-support-engineer-manager/33099/103739211408",
-    "id": "arm-c-suite-it-technical-support-engineer-manager-san-jose"
-  },
-  {
-    "employer_name": "Arm",
-    "job_title": "Layout Designer",
-    "job_city": "Austin",
-    "job_state": "Texas",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Layout Designer at Austin, Texas",
-    "job_apply_link": "https://careers.arm.com/job/austin/layout-designer/33099/104057300592",
-    "id": "arm-layout-designer-austin"
-  },
-  {
-    "employer_name": "Arm",
-    "job_title": "Director, Security Strategy, Risk & Transformation",
-    "job_city": "Austin",
-    "job_state": "Texas",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Director, Security Strategy, Risk & Transformation at Austin, Texas",
-    "job_apply_link": "https://careers.arm.com/job/austin/director-security-strategy-risk-and-transformation/33099/104078871200",
-    "id": "arm-director-security-strategy-risk-transformation-austin"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior PLC Field Service Technician – Data Center Power Systems",
+    "job_title": "SoC Infrastructure Design & Integration Fellow",
     "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Senior PLC Field Service Technician – Data Center Power Systems at Available in one of 26 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049351/Senior-PLC-Field-Service-Technician-Data-Center-Power-Systems",
-    "id": "abb-senior-plc-field-service-technician-data-center-power-systems-multiple"
+    "job_state": "Locations",
+    "job_posted_at": "Recently",
+    "job_description": "Hardware Engineering job for the role SoC Infrastructure Design & Integration Fellow at Multiple locations",
+    "job_apply_link": "https://careers.arm.com/job/austin/soc-infrastructure-design-and-integration-fellow/33099/103695680432",
+    "id": "arm-soc-infrastructure-design-integration-fellow-multiple"
   },
   {
     "employer_name": "ABB",
@@ -139,20 +142,10 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Business Development Manager - Food and Beverage OEM",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Business Development Manager - Food and Beverage OEM at Available in one of 47 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052291/Business-Development-Manager-Food-and-Beverage-OEM",
-    "id": "abb-business-development-manager-food-and-beverage-oem-multiple"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Business Development Manager, Transformers",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "hardware engineering job for the role Business Development Manager, Transformers at Available in one of 184 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054688/Business-Development-Manager-Transformers",
     "id": "abb-business-development-manager-transformers-multiple"
@@ -169,53 +162,73 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Field Service Operations Manager — Data Center Division",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Field Service Operations Manager — Data Center Division at Available in one of 54 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049611/Field-Service-Operations-Manager-—-Data-Center-Division",
-    "id": "abb-field-service-operations-manager-data-center-division-multiple"
+    "job_title": "Associate Project Engineer (Electrical)",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role Associate Project Engineer (Electrical) at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052218/Associate-Project-Engineer-Electrical",
+    "id": "abb-associate-project-engineer-electrical-mebane"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Gas Insulated Switchgear Commissioning Engineer",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 days ago",
-    "job_description": "hardware engineering job for the role Gas Insulated Switchgear Commissioning Engineer at Available in one of 52 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049613/Gas-Insulated-Switchgear-Commissioning-Engineer",
-    "id": "abb-gas-insulated-switchgear-commissioning-engineer-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Nuclear Qualification Coordinator",
+    "job_title": "Business Process Manager -  Digital Transformation - AI & Data Analytics",
     "job_city": "Multiple",
     "job_state": "Various",
     "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Nuclear Qualification Coordinator at Available in one of 8 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049361/Nuclear-Qualification-Coordinator",
-    "id": "abb-nuclear-qualification-coordinator-multiple"
+    "job_description": "hardware engineering job for the role Business Process Manager -  Digital Transformation - AI & Data Analytics at Available in one of 2 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052203/Business-Process-Manager-Digital-Transformation-AI-Data-Analytics",
+    "id": "abb-business-process-manager-digital-transformation-ai-data-analytics-multiple"
   },
   {
     "employer_name": "ABB",
-    "job_title": "VFD Support Specialist",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role VFD Support Specialist II at Available in one of 43 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045059/VFD-Support-Specialist-II",
-    "id": "abb-vfd-support-specialist-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Associate Field Service Technician",
-    "job_city": "Remote",
-    "job_state": "United States of America",
+    "job_title": "ELDS LV SWGR Production Operator 1st shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
     "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Associate Field Service Technician at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052520/Associate-Field-Service-Technician",
-    "id": "abb-associate-field-service-technician-remote"
+    "job_description": "hardware engineering job for the role ELDS LV SWGR Production Operator 1st shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045520/ELDS-LV-SWGR-Production-Operator-1st-shift",
+    "id": "abb-elds-lv-swgr-production-operator-1st-shift-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "ELDS LV SWGR Production Operator 2nd shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role ELDS LV SWGR Production Operator 2nd shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00047153/ELDS-LV-SWGR-Production-Operator-2nd-shift",
+    "id": "abb-elds-lv-swgr-production-operator-2nd-shift-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "ELDS MV SWGR Manufacturing/Quality Tester 1st shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role ELDS MV SWGR Manufacturing/Quality Tester 1st shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053923/ELDS-MV-SWGR-Manufacturing-Quality-Tester-1st-shift",
+    "id": "abb-elds-mv-swgr-manufacturing-quality-tester-1st-shift-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "ELDS Special Processes Department- Production Operator 1st shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role ELDS Special Processes Department- Production Operator 1st shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00020758/ELDS-Special-Processes-Department-Production-Operator-1st-shift",
+    "id": "abb-elds-special-processes-department-production-operator-1st-shift-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "ELDS MV SWGR Production Operator 1st shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role ELDS MV SWGR Production Operator 1st shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00044820/ELDS-MV-SWGR-Production-Operator-1st-shift",
+    "id": "abb-elds-mv-swgr-production-operator-1st-shift-mebane"
   },
   {
     "employer_name": "ABB",
@@ -242,7 +255,7 @@
     "job_title": "Business Development Manager - Southwest",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "1 week ago",
+    "job_posted_at": "2 weeks ago",
     "job_description": "hardware engineering job for the role Business Development Manager - Southwest at Available in one of 4 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00042997/Business-Development-Manager-Southwest",
     "id": "abb-business-development-manager-southwest-multiple"
@@ -262,7 +275,7 @@
     "job_title": "R&D Hardware Developer (f/m/d) – Functional Safety & Embedded Systems",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "2 days ago",
+    "job_posted_at": "3 days ago",
     "job_description": "hardware engineering job for the role R&D Hardware Developer (f/m/d) – Functional Safety & Embedded Systems at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054882/R-D-Hardware-Developer-f-m-d-Functional-Safety-Embedded-Systems",
     "id": "abb-r-d-hardware-developer-f-m-d-functional-safety-embedded-systems-multiple"
@@ -272,7 +285,7 @@
     "job_title": "Internship in Mechanical Engineering R&D f/m/d (80-100%)",
     "job_city": "Untersiggenthal",
     "job_state": "Aargau",
-    "job_posted_at": "5 days ago",
+    "job_posted_at": "6 days ago",
     "job_description": "hardware engineering job for the role Internship in Mechanical Engineering R&D f/m/d (80-100%) at Untersiggenthal, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054674/Internship-in-Mechanical-Engineering-R-D-f-m-d-80-100",
     "id": "abb-internship-in-mechanical-engineering-r-d-f-m-d-80-100-untersiggenthal"
@@ -292,7 +305,7 @@
     "job_title": "Electronic Engineer 电子研发工程师 (SSCB方向）",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "hardware engineering job for the role Electronic Engineer 电子研发工程师 (SSCB方向） at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052090/Electronic-Engineer-电子研发工程师-SSCB方向）",
     "id": "abb-electronic-engineer-sscb-multiple"
@@ -312,7 +325,7 @@
     "job_title": "Robotics Technical IT/ IS Support Specialist",
     "job_city": "Sesto San Giovanni",
     "job_state": "Milano",
-    "job_posted_at": "6 days ago",
+    "job_posted_at": "1 week ago",
     "job_description": "hardware engineering job for the role Robotics Technical IT/ IS Support Specialist at Sesto San Giovanni, Milano, Italy",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052443/Robotics-Technical-IT-IS-Support-Specialist",
     "id": "abb-robotics-technical-it-is-support-specialist-sesto-san-giovanni"
@@ -332,7 +345,7 @@
     "job_title": "AI Software Engineer Intern",
     "job_city": "Shanghai",
     "job_state": "Shanghai",
-    "job_posted_at": "6 days ago",
+    "job_posted_at": "1 week ago",
     "job_description": "hardware engineering job for the role AI Software Engineer Intern at Shanghai, Shanghai, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052857/AI-Software-Engineer-Intern",
     "id": "abb-ai-software-engineer-intern-shanghai"
@@ -359,10 +372,20 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "Power Electronic Engineer SSCB Platform",
+    "job_city": "Bergamo",
+    "job_state": "Bergamo",
+    "job_posted_at": "1 day ago",
+    "job_description": "hardware engineering job for the role Power Electronic Engineer SSCB Platform at Bergamo, Bergamo, Italy",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045695/Power-Electronic-Engineer-SSCB-Platform",
+    "id": "abb-power-electronic-engineer-sscb-platform-bergamo"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "R&D Senior Hardware Engineer (80 - 100%)  f/m/d",
     "job_city": "Quartino",
     "job_state": "Ticino",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "hardware engineering job for the role R&D Senior Hardware Engineer (80 - 100%)  f/m/d at Quartino, Ticino, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00045269/R-D-Senior-Hardware-Engineer-80-100-f-m-d",
     "id": "abb-r-d-senior-hardware-engineer-80-100-f-m-d-quartino"
@@ -382,7 +405,7 @@
     "job_title": "(80 - 100%) R&D Engineer – Product Lifecycle, Quality & Compliance",
     "job_city": "Untersiggenthal",
     "job_state": "Aargau",
-    "job_posted_at": "2 days ago",
+    "job_posted_at": "3 days ago",
     "job_description": "hardware engineering job for the role (80 - 100%) R&D Engineer – Product Lifecycle, Quality & Compliance at Untersiggenthal, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053692/-80-100-R-D-Engineer-Product-Lifecycle-Quality-Compliance",
     "id": "abb-80-100-r-d-engineer-product-lifecycle-quality-compliance-untersiggenthal"
@@ -412,7 +435,7 @@
     "job_title": "Project Engineer",
     "job_city": "Zagreb",
     "job_state": "Grad Zagreb",
-    "job_posted_at": "2 days ago",
+    "job_posted_at": "3 days ago",
     "job_description": "hardware engineering job for the role Project Engineer at Zagreb, Grad Zagreb, Croatia",
     "job_apply_link": "https://careers.abb/global/en/job/JR00043146/Project-Engineer",
     "id": "abb-project-engineer-zagreb"
@@ -452,7 +475,7 @@
     "job_title": "电气工程师-机器人校招",
     "job_city": "Shanghai",
     "job_state": "Shanghai",
-    "job_posted_at": "5 weeks ago",
+    "job_posted_at": "6 weeks ago",
     "job_description": "hardware engineering job for the role 电气工程师-机器人校招 at Shanghai, Shanghai, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00049957/电气工程师-机器人校招",
     "id": "abb--shanghai"
@@ -462,7 +485,7 @@
     "job_title": "Account Manager to B&R Industrial Automation",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "6 days ago",
+    "job_posted_at": "1 week ago",
     "job_description": "hardware engineering job for the role Account Manager to B&R Industrial Automation at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052888/Account-Manager-to-B-R-Industrial-Automation",
     "id": "abb-account-manager-to-b-r-industrial-automation-multiple"
@@ -512,7 +535,7 @@
     "job_title": "R&D Engineer (f/m/d) 80-100%",
     "job_city": "Quartino",
     "job_state": "Ticino",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "hardware engineering job for the role R&D Engineer (f/m/d) 80-100% at Quartino, Ticino, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00046744/R-D-Engineer-f-m-d-80-100",
     "id": "abb-r-d-engineer-f-m-d-80-100-quartino"
@@ -532,7 +555,7 @@
     "job_title": "R&D Engineer",
     "job_city": "Napier",
     "job_state": "Hawke's Bay",
-    "job_posted_at": "Today",
+    "job_posted_at": "1 day ago",
     "job_description": "hardware engineering job for the role R&D Engineer at Napier, Hawke's Bay, New Zealand",
     "job_apply_link": "https://careers.abb/global/en/job/JR00044487/R-D-Engineer",
     "id": "abb-r-d-engineer-napier"
@@ -542,7 +565,7 @@
     "job_title": "Junior Test Engineer",
     "job_city": "Estonia",
     "job_state": "Estonia",
-    "job_posted_at": "5 days ago",
+    "job_posted_at": "6 days ago",
     "job_description": "hardware engineering job for the role Junior Test Engineer at Estonia",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054281/Junior-Test-Engineer",
     "id": "abb-junior-test-engineer-estonia"
@@ -582,7 +605,7 @@
     "job_title": "Electronic Hardware Engineer",
     "job_city": "Bergamo",
     "job_state": "Bergamo",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "hardware engineering job for the role Electronic Hardware Engineer at Bergamo, Bergamo, Italy",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053664/Electronic-Hardware-Engineer",
     "id": "abb-electronic-hardware-engineer-bergamo"
@@ -592,17 +615,27 @@
     "job_title": "Scientist - Power Electronic Converters (80-100%)  All genders",
     "job_city": "Baden-Daettwil",
     "job_state": "Aargau",
-    "job_posted_at": "2 days ago",
+    "job_posted_at": "3 days ago",
     "job_description": "hardware engineering job for the role Scientist - Power Electronic Converters (80-100%)  All genders at Baden-Daettwil, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053510/Scientist-Power-Electronic-Converters-80-100-All-genders",
     "id": "abb-scientist-power-electronic-converters-80-100-all-genders-baden-daettwil"
   },
   {
     "employer_name": "ABB",
+    "job_title": "Quality Control Technician f/m/d (80-100%)",
+    "job_city": "Quartino",
+    "job_state": "Ticino",
+    "job_posted_at": "1 day ago",
+    "job_description": "hardware engineering job for the role Quality Control Technician f/m/d (80-100%) at Quartino, Ticino, Switzerland",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054327/Quality-Control-Technician-f-m-d-80-100",
+    "id": "abb-quality-control-technician-f-m-d-80-100-quartino"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Scientist (Senior) Power Electronic Converters 80-100% (f/m/d)",
     "job_city": "Baden-Daettwil",
     "job_state": "Aargau",
-    "job_posted_at": "2 days ago",
+    "job_posted_at": "3 days ago",
     "job_description": "hardware engineering job for the role Scientist (Senior) Power Electronic Converters 80-100% (f/m/d) at Baden-Daettwil, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00036947/Scientist-Senior-Power-Electronic-Converters-80-100-f-m-d",
     "id": "abb-scientist-senior-power-electronic-converters-80-100-f-m-d-baden-daettwil"
@@ -622,27 +655,17 @@
     "job_title": "Testing Engineer 测试工程师-SSCB",
     "job_city": "Xiamen",
     "job_state": "Fujian",
-    "job_posted_at": "1 week ago",
+    "job_posted_at": "2 weeks ago",
     "job_description": "hardware engineering job for the role Testing Engineer 测试工程师-SSCB at Xiamen, Fujian, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053591/Testing-Engineer-测试工程师-SSCB",
     "id": "abb-testing-engineer-sscb-xiamen"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Thesis Work for Seeing Is Verifying: Simulation-in-the-Loop Development of AI-Generated Robot Programs with Local Vision-Language Models",
-    "job_city": "Not Specific",
-    "job_state": "Not Specific",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Thesis Work for Seeing Is Verifying: Simulation-in-the-Loop Development of AI-Generated Robot Programs with Local Vision-Language Models at Not Specific",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052638/Thesis-Work-for-Seeing-Is-Verifying-Simulation-in-the-Loop-Development-of-AI-Generated-Robot-Programs-with-Local-Vision-Language-Models",
-    "id": "abb-thesis-work-for-seeing-is-verifying-simulation-in-the-loop-development-of-ai-generated-robot-programs-with-local-vision-language-models-not-specific"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Robotics Commissioning Engineer",
     "job_city": "Sant Quirze del Valles",
     "job_state": "Barcelona",
-    "job_posted_at": "2 weeks ago",
+    "job_posted_at": "3 weeks ago",
     "job_description": "hardware engineering job for the role Robotics Commissioning Engineer at Sant Quirze del Valles, Barcelona, Spain",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052027/Robotics-Commissioning-Engineer",
     "id": "abb-robotics-commissioning-engineer-sant-quirze-del-valles"
@@ -652,10 +675,20 @@
     "job_title": "Analista de Engenharia de Projetos Pleno",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
+    "job_posted_at": "3 weeks ago",
     "job_description": "hardware engineering job for the role Analista de Engenharia de Projetos Pleno at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053071/Analista-de-Engenharia-de-Projetos-Pleno",
     "id": "abb-analista-de-engenharia-de-projetos-pleno-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Field Service Engineer",
+    "job_city": "Stockport",
+    "job_state": "Manchester",
+    "job_posted_at": "Today",
+    "job_description": "hardware engineering job for the role Field Service Engineer at Stockport, Manchester, United Kingdom",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055172/Field-Service-Engineer",
+    "id": "abb-field-service-engineer-stockport"
   },
   {
     "employer_name": "ABB",
