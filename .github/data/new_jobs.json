@@ -1,83 +1,83 @@
 [
   {
+    "employer_name": "Arm",
+    "job_title": "GPU Software Intern - Software Optimisation Team",
+    "job_city": "Shanghai",
+    "job_state": "China",
+    "job_posted_at": "Recently",
+    "job_description": "Hardware Engineering job for the role GPU Software Intern - Software Optimisation Team at Shanghai, China",
+    "job_apply_link": "https://careers.arm.com/job/shanghai/gpu-software-intern-software-optimisation-team/33099/104392084944",
+    "id": "arm-gpu-software-intern-software-optimisation-team-shanghai"
+  },
+  {
+    "employer_name": "Arm",
+    "job_title": "GPU Tooling Software Engineering Intern",
+    "job_city": "Shanghai",
+    "job_state": "China",
+    "job_posted_at": "Recently",
+    "job_description": "Hardware Engineering job for the role GPU Tooling Software Engineering Intern at Shanghai, China",
+    "job_apply_link": "https://careers.arm.com/job/shanghai/gpu-tooling-software-engineering-intern/33099/104392084912",
+    "id": "arm-gpu-tooling-software-engineering-intern-shanghai"
+  },
+  {
+    "employer_name": "Arm",
+    "job_title": "Graduate Engineer – AI/ML-Driven ASIC Test and Operations Automation",
+    "job_city": "Austin",
+    "job_state": "Texas",
+    "job_posted_at": "Recently",
+    "job_description": "Hardware Engineering job for the role Graduate Engineer – AI/ML-Driven ASIC Test and Operations Automation at Austin, Texas",
+    "job_apply_link": "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
+    "id": "arm-graduate-engineer-ai-ml-driven-asic-test-and-operations-automation-austin"
+  },
+  {
+    "employer_name": "Arm",
+    "job_title": "SoC Security Architecture",
+    "job_city": "San Diego",
+    "job_state": "California",
+    "job_posted_at": "Recently",
+    "job_description": "Hardware Engineering job for the role SoC Security Architecture at San Diego, California",
+    "job_apply_link": "https://careers.arm.com/job/san-diego/soc-security-architecture/33099/98440561984",
+    "id": "arm-soc-security-architecture-san-diego"
+  },
+  {
+    "employer_name": "Arm",
+    "job_title": "Field Application Engineer (Solution Architect)",
+    "job_city": "San Jose",
+    "job_state": "California",
+    "job_posted_at": "Recently",
+    "job_description": "Hardware Engineering job for the role Field Application Engineer (Solution Architect) at San Jose, California",
+    "job_apply_link": "https://careers.arm.com/job/san-jose/field-application-engineer-solution-architect/33099/96010939696",
+    "id": "arm-field-application-engineer-solution-architect-san-jose"
+  },
+  {
     "employer_name": "Micron",
-    "job_title": "Intern - Enterprise SSD Architecture",
+    "job_title": "Engineer - HIG HBM PSE",
     "job_city": "Boise",
     "job_state": "Idaho",
     "job_posted_at": "Posted a day ago",
-    "job_description": "hardware engineering job for the role Intern - Enterprise SSD Architecture at Boise, Idaho, United States of America",
-    "job_apply_link": "https://careers.micron.com/careers/job/45388960",
-    "id": "micron-intern-enterprise-ssd-architecture-boise"
+    "job_description": "hardware engineering job for the role Staff Engineer - HIG HBM PSE at Boise, Idaho, United States of America",
+    "job_apply_link": "https://careers.micron.com/careers/job/45999086",
+    "id": "micron-engineer-hig-hbm-pse-boise"
+  },
+  {
+    "employer_name": "Micron",
+    "job_title": "Semiconductor Design Eng SMTS",
+    "job_city": "Richardson",
+    "job_state": "Texas",
+    "job_posted_at": "Posted a day ago",
+    "job_description": "hardware engineering job for the role Semiconductor Design Eng SMTS at Richardson, Texas, United States of America",
+    "job_apply_link": "https://careers.micron.com/careers/job/45999090",
+    "id": "micron-semiconductor-design-eng-smts-richardson"
   },
   {
     "employer_name": "IBM",
-    "job_title": "FlashCore Module Hardware Technician - Pilot Line & Test Operations",
-    "job_city": "Houston",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role FlashCore Module Hardware Technician - Pilot Line & Test Operations at ProfessionalHouston, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142253&source=WEB_Search_NA",
-    "id": "ibm-flashcore-module-hardware-technician-pilot-line-test-operations-houston"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Environmental Engineering and Compliance Lead",
+    "job_title": "ELH Firmware Developer - PR/SM (LPAR) - Poughkeepsie -",
     "job_city": "POUGHKEEPSIE",
     "job_state": "US",
     "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Environmental Engineering and Compliance Lead at ProfessionalPOUGHKEEPSIE, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137871&source=WEB_Search_NA",
-    "id": "ibm-environmental-engineering-and-compliance-lead-poughkeepsie"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Field Service Technician, Grand Rapids MI",
-    "job_city": "Lansing",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Field Service Technician, Grand Rapids MI at ProfessionalLansing, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148264&source=WEB_Search_NA",
-    "id": "ibm-field-service-technician-grand-rapids-mi-lansing"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Conversational AI Lead",
-    "job_city": "Multiple Cities",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Conversational AI Lead at ProfessionalMultiple Cities",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147905&source=WEB_Search_NA",
-    "id": "ibm-conversational-ai-lead-multiple-cities"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Conversational AI Engineer",
-    "job_city": "Multiple Cities",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Senior Conversational AI Engineer at ProfessionalMultiple Cities",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148204&source=WEB_Search_NA",
-    "id": "ibm-conversational-ai-engineer-multiple-cities"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Confluent - Enterprise Architect,  Business Systems & Technology",
-    "job_city": "Multiple Cities",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Confluent - Enterprise Architect,  Business Systems & Technology at ProfessionalMultiple Cities",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146472&source=WEB_Search_NA",
-    "id": "ibm-confluent-enterprise-architect-business-systems-technology-multiple-cities"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Confluent - Product Management, Cloud Gross Margin & Global Expansion",
-    "job_city": "Multiple Cities",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Confluent - Product Management, Cloud Gross Margin & Global Expansion at ProfessionalMultiple Cities",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148228&source=WEB_Search_NA",
-    "id": "ibm-confluent-product-management-cloud-gross-margin-global-expansion-multiple-cities"
+    "job_description": "Hardware Engineering job for the role ELH Firmware Developer - PR/SM (LPAR) - Poughkeepsie - 2027 at Entry LevelPOUGHKEEPSIE, US",
+    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148269&source=WEB_Search_NA",
+    "id": "ibm-elh-firmware-developer-pr-sm-lpar-poughkeepsie-poughkeepsie"
   },
   {
     "employer_name": "ABB",
@@ -121,63 +121,113 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Sales Specialist – Continuous Gas Analyzer / CEMS",
-    "job_city": "Multiple",
-    "job_state": "Various",
+    "job_title": "ELDS MV SWGR Manufacturing/Quality Tester 1st shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
     "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Sales Specialist – Continuous Gas Analyzer / CEMS at Available in one of 5 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052814/Sales-Specialist-Continuous-Gas-Analyzer-CEMS",
-    "id": "abb-sales-specialist-continuous-gas-analyzer-cems-multiple"
+    "job_description": "hardware engineering job for the role ELDS MV SWGR Manufacturing/Quality Tester 1st shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053923/ELDS-MV-SWGR-Manufacturing-Quality-Tester-1st-shift",
+    "id": "abb-elds-mv-swgr-manufacturing-quality-tester-1st-shift-mebane"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician (West Region)",
+    "job_title": "ELDS MV SWGR Production Operator 1st shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role ELDS MV SWGR Production Operator 1st shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00044820/ELDS-MV-SWGR-Production-Operator-1st-shift",
+    "id": "abb-elds-mv-swgr-production-operator-1st-shift-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "ELDS LIS Supervisor 1st Shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role ELDS LIS Supervisor 1st Shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00048974/ELDS-LIS-Supervisor-1st-Shift",
+    "id": "abb-elds-lis-supervisor-1st-shift-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "ELSP Production Operator 2nd Shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role ELSP Production Operator 2nd Shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00049014/ELSP-Production-Operator-2nd-Shift",
+    "id": "abb-elsp-production-operator-2nd-shift-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Associate Project Engineer",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Associate Project Engineer at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00043722/Associate-Project-Engineer",
+    "id": "abb-associate-project-engineer-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Drives Field Service Technician-WI",
     "job_city": "Remote",
     "job_state": "United States of America",
     "job_posted_at": "1 day ago",
-    "job_description": "hardware engineering job for the role Senior Field Service Technician (West Region) at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045452/Senior-Field-Service-Technician-West-Region",
-    "id": "abb-senior-field-service-technician-west-region-remote"
+    "job_description": "hardware engineering job for the role Drives Field Service Technician-WI at Remote, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045462/Drives-Field-Service-Technician-WI",
+    "id": "abb-drives-field-service-technician-wi-remote"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician (West Region)",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 day ago",
-    "job_description": "hardware engineering job for the role Senior Field Service Technician (West Region) at Available in one of 3 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045454/Senior-Field-Service-Technician-West-Region",
-    "id": "abb-senior-field-service-technician-west-region-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Data Center CoE - Sr. Field Service Technician",
-    "job_city": "Multiple",
-    "job_state": "Various",
+    "job_title": "Associate Project Engineer",
+    "job_city": "Houston",
+    "job_state": "Texas",
     "job_posted_at": "6 days ago",
-    "job_description": "hardware engineering job for the role Data Center CoE - Sr. Field Service Technician at Available in one of 51 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055351/Data-Center-CoE-Sr-Field-Service-Technician",
-    "id": "abb-data-center-coe-sr-field-service-technician-multiple"
+    "job_description": "hardware engineering job for the role Associate Project Engineer at Houston, Texas, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050950/Associate-Project-Engineer",
+    "id": "abb-associate-project-engineer-houston"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Field Service Operations Manager — Data Center Division",
+    "job_title": "Senior Project Engineer",
+    "job_city": "Houston",
+    "job_state": "Texas",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Senior Project Engineer at Houston, Texas, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00039554/Senior-Project-Engineer",
+    "id": "abb-senior-project-engineer-houston"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Industrial Account Manager",
+    "job_city": "Houston",
+    "job_state": "Texas",
+    "job_posted_at": "2 days ago",
+    "job_description": "hardware engineering job for the role Industrial Account Manager at Houston, Texas, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055160/Industrial-Account-Manager",
+    "id": "abb-industrial-account-manager-houston"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Key Account Manager - EPC",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 days ago",
+    "job_description": "hardware engineering job for the role Key Account Manager - EPC at Available in one of 2 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054560/Key-Account-Manager-EPC",
+    "id": "abb-key-account-manager-epc-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Business Development Manager - Southwest",
     "job_city": "Multiple",
     "job_state": "Various",
     "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role Field Service Operations Manager — Data Center Division at Available in one of 54 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049611/Field-Service-Operations-Manager-—-Data-Center-Division",
-    "id": "abb-field-service-operations-manager-data-center-division-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Senior Field Service Technician at Available in one of 5 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00048313/Senior-Field-Service-Technician",
-    "id": "abb-senior-field-service-technician-multiple"
+    "job_description": "hardware engineering job for the role Business Development Manager - Southwest at Available in one of 4 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00042997/Business-Development-Manager-Southwest",
+    "id": "abb-business-development-manager-southwest-multiple"
   },
   {
     "employer_name": "ABB",
@@ -198,16 +248,6 @@
     "job_description": "hardware engineering job for the role R&D Hardware Developer (f/m/d) – Functional Safety & Embedded Systems at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054882/R-D-Hardware-Developer-f-m-d-Functional-Safety-Embedded-Systems",
     "id": "abb-r-d-hardware-developer-f-m-d-functional-safety-embedded-systems-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior R&D Electronics Engineer",
-    "job_city": "Raleigh",
-    "job_state": "North Carolina",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Senior R&D Electronics Engineer at Raleigh, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053234/Senior-R-D-Electronics-Engineer",
-    "id": "abb-senior-r-d-electronics-engineer-raleigh"
   },
   {
     "employer_name": "ABB",
@@ -258,16 +298,6 @@
     "job_description": "hardware engineering job for the role Robotics Technical IT/ IS Support Specialist at Sesto San Giovanni, Milano, Italy",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052443/Robotics-Technical-IT-IS-Support-Specialist",
     "id": "abb-robotics-technical-it-is-support-specialist-sesto-san-giovanni"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "QCS Project Engineer",
-    "job_city": "Westerville",
-    "job_state": "Ohio",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role QCS Project Engineer at Westerville, Ohio, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00044843/QCS-Project-Engineer",
-    "id": "abb-qcs-project-engineer-westerville"
   },
   {
     "employer_name": "ABB",
@@ -421,16 +451,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "PLC Programming Specialist",
-    "job_city": "Ormond Beach",
-    "job_state": "Florida",
-    "job_posted_at": "1 years ago",
-    "job_description": "hardware engineering job for the role PLC Programming Specialist at Ormond Beach, Florida, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/96941112/PLC-Programming-Specialist",
-    "id": "abb-plc-programming-specialist-ormond-beach"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Sales Specialist",
     "job_city": "Jinan",
     "job_state": "Shandong",
@@ -458,16 +478,6 @@
     "job_description": "hardware engineering job for the role (80 - 100%) Senior Technical Specialist at Baden, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00050926/-80-100-Senior-Technical-Specialist",
     "id": "abb-80-100-senior-technical-specialist-baden"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Associate Demand Field Service Technician",
-    "job_city": "Cleveland",
-    "job_state": "Ohio",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Associate Demand Field Service Technician at Cleveland, Ohio, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00037045/Associate-Demand-Field-Service-Technician",
-    "id": "abb-associate-demand-field-service-technician-cleveland"
   },
   {
     "employer_name": "ABB",
@@ -591,16 +601,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "MV Final - Production Operator - 3rd Shift",
-    "job_city": "Pinetops",
-    "job_state": "North Carolina",
-    "job_posted_at": "1 day ago",
-    "job_description": "hardware engineering job for the role MV Final - Production Operator - 3rd Shift at Pinetops, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052051/MV-Final-Production-Operator-3rd-Shift",
-    "id": "abb-mv-final-production-operator-3rd-shift-pinetops"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Quality Technician (80-100%)",
     "job_city": "Quartino",
     "job_state": "Ticino",
@@ -661,42 +661,12 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Power Electronics Scientist",
-    "job_city": "Raleigh",
-    "job_state": "North Carolina",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role Power Electronics Scientist at Raleigh, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046300/Power-Electronics-Scientist",
-    "id": "abb-power-electronics-scientist-raleigh"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Power System Control Engineer",
-    "job_city": "Richmond",
-    "job_state": "Virginia",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role R&D Power System Control Engineer at Richmond, Virginia, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047750/R-D-Power-System-Control-Engineer",
-    "id": "abb-r-d-power-system-control-engineer-richmond"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Associate Hardware Project Engineer",
-    "job_city": "Cleveland",
-    "job_state": "Ohio",
+    "job_title": "Area Sales Manager - OEM",
+    "job_city": "Multiple",
+    "job_state": "Various",
     "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Associate Hardware Project Engineer at Cleveland, Ohio, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049147/Associate-Hardware-Project-Engineer",
-    "id": "abb-associate-hardware-project-engineer-cleveland"
-  },
-  {
-    "employer_name": "ANALOG DEVICES",
-    "job_title": "System Applications Engineer",
-    "job_city": "2 Locations",
-    "job_state": "",
-    "job_posted_at": "Posted Today",
-    "job_description": "hardware engineering job for the role System Applications Engineer at 2 Locations",
-    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-NC-Durham/System-Applications-Engineer_R267491?q=hardware+engineering&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
-    "id": "analog-devices-system-applications-engineer-2-locations"
+    "job_description": "hardware engineering job for the role Area Sales Manager - OEM at Available in one of 3 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052367/Area-Sales-Manager-OEM",
+    "id": "abb-area-sales-manager-oem-multiple"
   }
 ]
