@@ -1,93 +1,73 @@
 [
   {
     "employer_name": "Google",
-    "job_title": "Manufacturing Operations Lead",
-    "job_city": "Goleta",
-    "job_state": "CA",
-    "job_posted_at": "Recently",
-    "job_description": "5 Category: Hardware Engineering. Level: corporate_fareGoogle. Posted: Recently. Full Title: Manufacturing Operations Lead",
-    "job_apply_link": "https://www.google.com/about/careers/applications/jobs/results/117195270764012230-manufacturing-operations-lead?q=%22Hardware+Engineering%22&location=United+States&target_level=INTERN_AND_APPRENTICE&target_level=EARLY&target_level=ADVANCED&target_level=MID&degree=MASTERS&degree=ASSOCIATE&degree=BACHELORS&employment_type=TEMPORARY&employment_type=INTERN&employment_type=PART_TIME&employment_type=FULL_TIME",
-    "id": "google-manufacturing-operations-lead-goleta"
-  },
-  {
-    "employer_name": "Google",
-    "job_title": "Staff CPU Architecture and Performance Architect",
+    "job_title": "Staff CPU Performance Architect",
     "job_city": "Poughkeepsie",
     "job_state": "NY",
     "job_posted_at": "Recently",
-    "job_description": "25 Category: Hardware Engineering. Level: corporate_fareGoogle. Posted: Recently. Full Title: Staff CPU Architecture and Performance Architect",
-    "job_apply_link": "https://www.google.com/about/careers/applications/jobs/results/113322515933078214-staff-cpu-architecture-and-performance-architect?q=%22Hardware+Engineering%22&location=United+States&target_level=INTERN_AND_APPRENTICE&target_level=EARLY&target_level=ADVANCED&target_level=MID&degree=MASTERS&degree=ASSOCIATE&degree=BACHELORS&employment_type=TEMPORARY&employment_type=INTERN&employment_type=PART_TIME&employment_type=FULL_TIME&page=2",
-    "id": "google-staff-cpu-architecture-and-performance-architect-poughkeepsie"
+    "job_description": "44 Category: Hardware Engineering. Level: corporate_fareGoogle. Posted: Recently. Full Title: Staff CPU Performance Architect",
+    "job_apply_link": "https://www.google.com/about/careers/applications/jobs/results/123299072126657222-staff-cpu-performance-architect?q=%22Hardware+Engineering%22&location=United+States&target_level=INTERN_AND_APPRENTICE&target_level=EARLY&target_level=ADVANCED&target_level=MID&degree=MASTERS&degree=ASSOCIATE&degree=BACHELORS&employment_type=TEMPORARY&employment_type=INTERN&employment_type=PART_TIME&employment_type=FULL_TIME&page=3",
+    "id": "google-staff-cpu-performance-architect-poughkeepsie"
   },
   {
     "employer_name": "Arm",
-    "job_title": "Technical Program Manager, Datacenter AI / ML",
-    "job_city": "San Jose",
-    "job_state": "California",
+    "job_title": "Engineer Physical Design - (DTCO)",
+    "job_city": "Bengaluru",
+    "job_state": "India",
     "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Principal Technical Program Manager, Datacenter AI / ML at San Jose, California",
-    "job_apply_link": "https://careers.arm.com/job/san-jose/principal-technical-program-manager-datacenter-ai-ml/33099/94327613392",
-    "id": "arm-technical-program-manager-datacenter-ai-ml-san-jose"
+    "job_description": "Hardware Engineering job for the role Senior Engineer Physical Design - (DTCO) at Bengaluru, India",
+    "job_apply_link": "https://careers.arm.com/job/bengaluru/senior-engineer-physical-design-dtco/33099/103677592928",
+    "id": "arm-engineer-physical-design-dtco-bengaluru"
+  },
+  {
+    "employer_name": "Arm",
+    "job_title": "/Staff RTL Design Engineer",
+    "job_city": "Austin",
+    "job_state": "Texas",
+    "job_posted_at": "Recently",
+    "job_description": "Hardware Engineering job for the role Principal /Staff RTL Design Engineer at Austin, Texas",
+    "job_apply_link": "https://careers.arm.com/job/austin/principal-staff-rtl-design-engineer/33099/104468011888",
+    "id": "arm-staff-rtl-design-engineer-austin"
+  },
+  {
+    "employer_name": "Arm",
+    "job_title": "Technical Director of Architecture",
+    "job_city": "Austin",
+    "job_state": "Texas",
+    "job_posted_at": "Recently",
+    "job_description": "Hardware Engineering job for the role Technical Director of Architecture at Austin, Texas",
+    "job_apply_link": "https://careers.arm.com/job/austin/technical-director-of-architecture/33099/104473459904",
+    "id": "arm-technical-director-of-architecture-austin"
   },
   {
     "employer_name": "Micron",
-    "job_title": "Sr Signal and Power Integrity Lab Engineer, Signal Integrity",
+    "job_title": "ID1 Fab PAC (Pump, Abatement and Chiller) Tool Install Coordinator",
     "job_city": "Boise",
     "job_state": "Idaho",
     "job_posted_at": "Posted a day ago",
-    "job_description": "hardware engineering job for the role Sr Signal and Power Integrity Lab Engineer, Signal Integrity at Boise, Idaho, United States of America",
-    "job_apply_link": "https://careers.micron.com/careers/job/45949950",
-    "id": "micron-sr-signal-and-power-integrity-lab-engineer-signal-integrity-boise"
+    "job_description": "hardware engineering job for the role ID1 Fab PAC (Pump, Abatement and Chiller) Tool Install Coordinator at Boise, Idaho, United States of America",
+    "job_apply_link": "https://careers.micron.com/careers/job/45979032",
+    "id": "micron-id1-fab-pac-pump-abatement-and-chiller-tool-install-coordinator-boise"
   },
   {
-    "employer_name": "IBM",
-    "job_title": "Hardware Developer Engineer (Tape Analog ASIC Designer)",
-    "job_city": "TUCSON",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Hardware Developer Engineer (Tape Analog ASIC Designer) at Entry LevelTUCSON, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148956&source=WEB_Search_NA",
-    "id": "ibm-hardware-developer-engineer-tape-analog-asic-designer-tucson"
+    "employer_name": "Micron",
+    "job_title": "SoC Microarchitect, Senior Member of Technical Staff (SMTS",
+    "job_city": "Richardson",
+    "job_state": "Texas",
+    "job_posted_at": "Posted a day ago",
+    "job_description": "hardware engineering job for the role SoC Microarchitect, Senior Member of Technical Staff (SMTS at Richardson, Texas, United States of America + 1 more",
+    "job_apply_link": "https://careers.micron.com/careers/job/46029069",
+    "id": "micron-soc-microarchitect-senior-member-of-technical-staff-smts-richardson"
   },
   {
-    "employer_name": "IBM",
-    "job_title": "IT Lab tech General Apprentice",
-    "job_city": "POUGHKEEPSIE",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role IT Lab tech General Apprentice at InternshipPOUGHKEEPSIE, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147826&source=WEB_Search_NA",
-    "id": "ibm-it-lab-tech-general-apprentice-poughkeepsie"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Confluent - Technical Support Specialist",
-    "job_city": "Multiple Cities",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Confluent - Technical Support Specialist at ProfessionalMultiple Cities",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148794&source=WEB_Search_NA",
-    "id": "ibm-confluent-technical-support-specialist-multiple-cities"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Software Engineer - Developer",
-    "job_city": "San Jose",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Senior Software Engineer - Developer at ProfessionalSan Jose, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148737&source=WEB_Search_NA",
-    "id": "ibm-software-engineer-developer-san-jose"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Data Analytics Engineer (TS//SCI)",
-    "job_city": "Reston",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Data Analytics Engineer (TS//SCI) at ProfessionalReston, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148607&source=WEB_Search_NA",
-    "id": "ibm-data-analytics-engineer-ts-sci-reston"
+    "employer_name": "ABB",
+    "job_title": "Senior Technical Business Developer – Grid Automation",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "Today",
+    "job_description": "hardware engineering job for the role Senior Technical Business Developer – Grid Automation at Available in one of 183 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00039399/Senior-Technical-Business-Developer-Grid-Automation",
+    "id": "abb-senior-technical-business-developer-grid-automation-multiple"
   },
   {
     "employer_name": "ABB",
@@ -131,6 +111,16 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "Advanced Leak Detection Sales Specialist - Western Region",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "Today",
+    "job_description": "hardware engineering job for the role Advanced Leak Detection Sales Specialist - Western Region at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054666/Advanced-Leak-Detection-Sales-Specialist-Western-Region",
+    "id": "abb-advanced-leak-detection-sales-specialist-western-region-multiple"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Business Development Manager - Food and Beverage OEM",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -138,6 +128,16 @@
     "job_description": "hardware engineering job for the role Business Development Manager - Food and Beverage OEM at Available in one of 47 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052291/Business-Development-Manager-Food-and-Beverage-OEM",
     "id": "abb-business-development-manager-food-and-beverage-oem-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Sales Specialist – Continuous Gas Analyzer / CEMS",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "Today",
+    "job_description": "hardware engineering job for the role Sales Specialist – Continuous Gas Analyzer / CEMS at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052814/Sales-Specialist-Continuous-Gas-Analyzer-CEMS",
+    "id": "abb-sales-specialist-continuous-gas-analyzer-cems-multiple"
   },
   {
     "employer_name": "ABB",
@@ -158,36 +158,6 @@
     "job_description": "hardware engineering job for the role Senior Field Service Technician (West Region) at Remote, United States of America",
     "job_apply_link": "https://careers.abb/global/en/job/JR00045452/Senior-Field-Service-Technician-West-Region",
     "id": "abb-senior-field-service-technician-west-region-remote"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Data Center CoE - Sr. Field Service Technician",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Data Center CoE - Sr. Field Service Technician at Available in one of 51 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055351/Data-Center-CoE-Sr-Field-Service-Technician",
-    "id": "abb-data-center-coe-sr-field-service-technician-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician (West Region)",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "3 days ago",
-    "job_description": "hardware engineering job for the role Senior Field Service Technician (West Region) at Available in one of 3 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045454/Senior-Field-Service-Technician-West-Region",
-    "id": "abb-senior-field-service-technician-west-region-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Senior Field Service Technician at Available in one of 5 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00048313/Senior-Field-Service-Technician",
-    "id": "abb-senior-field-service-technician-multiple"
   },
   {
     "employer_name": "ABB",
@@ -484,7 +454,7 @@
     "job_title": "Associate Demand Field Service Technician",
     "job_city": "Cleveland",
     "job_state": "Ohio",
-    "job_posted_at": "3 weeks ago",
+    "job_posted_at": "Today",
     "job_description": "hardware engineering job for the role Associate Demand Field Service Technician at Cleveland, Ohio, United States of America",
     "job_apply_link": "https://careers.abb/global/en/job/JR00037045/Associate-Demand-Field-Service-Technician",
     "id": "abb-associate-demand-field-service-technician-cleveland"
@@ -521,6 +491,26 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "QCS Field Service Technician -Spring Grove PA",
+    "job_city": "Remote",
+    "job_state": "United States of America",
+    "job_posted_at": "Today",
+    "job_description": "hardware engineering job for the role QCS Field Service Technician -Spring Grove PA at Remote, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050777/QCS-Field-Service-Technician-Spring-Grove-PA",
+    "id": "abb-qcs-field-service-technician-spring-grove-pa-remote"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Senior Digital Solution Specialist",
+    "job_city": "Lima",
+    "job_state": "Lima",
+    "job_posted_at": "Today",
+    "job_description": "hardware engineering job for the role Senior Digital Solution Specialist at Lima, Lima, Peru",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045803/Senior-Digital-Solution-Specialist",
+    "id": "abb-senior-digital-solution-specialist-lima"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "AI Product Development Architect",
     "job_city": "Sarajevo",
     "job_state": "Bosnia and Herzegovina",
@@ -551,16 +541,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Electronic Hardware Engineer",
-    "job_city": "Bergamo",
-    "job_state": "Bergamo",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Electronic Hardware Engineer at Bergamo, Bergamo, Italy",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053664/Electronic-Hardware-Engineer",
-    "id": "abb-electronic-hardware-engineer-bergamo"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Scientist - Power Electronic Converters (80-100%)  All genders",
     "job_city": "Baden-Daettwil",
     "job_state": "Aargau",
@@ -578,6 +558,16 @@
     "job_description": "hardware engineering job for the role Quality Control Technician f/m/d (80-100%) at Quartino, Ticino, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054327/Quality-Control-Technician-f-m-d-80-100",
     "id": "abb-quality-control-technician-f-m-d-80-100-quartino"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Electronic Hardware Engineer",
+    "job_city": "Bergamo",
+    "job_state": "Bergamo",
+    "job_posted_at": "1 week ago",
+    "job_description": "hardware engineering job for the role Electronic Hardware Engineer at Bergamo, Bergamo, Italy",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053664/Electronic-Hardware-Engineer",
+    "id": "abb-electronic-hardware-engineer-bergamo"
   },
   {
     "employer_name": "ABB",
@@ -678,6 +668,16 @@
     "job_description": "hardware engineering job for the role R&D Power System Control Engineer at Richmond, Virginia, United States of America",
     "job_apply_link": "https://careers.abb/global/en/job/JR00047750/R-D-Power-System-Control-Engineer",
     "id": "abb-r-d-power-system-control-engineer-richmond"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Industrial Growth Leader",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "Today",
+    "job_description": "hardware engineering job for the role Industrial Growth Leader at Available in one of 7 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054562/Industrial-Growth-Leader",
+    "id": "abb-industrial-growth-leader-multiple"
   },
   {
     "employer_name": "ABB",
