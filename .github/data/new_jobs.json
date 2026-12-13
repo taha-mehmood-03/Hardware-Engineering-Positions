@@ -1,25 +1,5 @@
 [
   {
-    "employer_name": "Micron",
-    "job_title": "Signal Integrity and Scale-up Architect",
-    "job_city": "Richardson",
-    "job_state": "Texas",
-    "job_posted_at": "Posted 2 days ago",
-    "job_description": "hardware engineering job for the role Signal Integrity and Scale-up Architect at Richardson, Texas, United States of America + 1 more",
-    "job_apply_link": "https://careers.micron.com/careers/job/46029048",
-    "id": "micron-signal-integrity-and-scale-up-architect-richardson"
-  },
-  {
-    "employer_name": "Micron",
-    "job_title": "Photolithography Equipment Owner Engineer",
-    "job_city": "Boise",
-    "job_state": "Idaho",
-    "job_posted_at": "Posted 2 days ago",
-    "job_description": "hardware engineering job for the role Senior Photolithography Equipment Owner Engineer at Boise, Idaho, United States of America",
-    "job_apply_link": "https://careers.micron.com/careers/job/46047320",
-    "id": "micron-photolithography-equipment-owner-engineer-boise"
-  },
-  {
     "employer_name": "ABB",
     "job_title": "Senior Technical Business Developer – Grid Automation",
     "job_city": "Multiple",
@@ -71,53 +51,53 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Advanced Leak Detection Sales Specialist - Western Region",
+    "job_title": "HSE Specialist",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "2 days ago",
-    "job_description": "hardware engineering job for the role Advanced Leak Detection Sales Specialist - Western Region at Available in one of 5 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054666/Advanced-Leak-Detection-Sales-Specialist-Western-Region",
-    "id": "abb-advanced-leak-detection-sales-specialist-western-region-multiple"
+    "job_posted_at": "3 days ago",
+    "job_description": "hardware engineering job for the role HSE Specialist at Available in one of 2 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00027738/HSE-Specialist",
+    "id": "abb-hse-specialist-multiple"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Business Development Manager - Food and Beverage OEM",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "4 days ago",
-    "job_description": "hardware engineering job for the role Business Development Manager - Food and Beverage OEM at Available in one of 47 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052291/Business-Development-Manager-Food-and-Beverage-OEM",
-    "id": "abb-business-development-manager-food-and-beverage-oem-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Sales Specialist – Continuous Gas Analyzer / CEMS",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 days ago",
-    "job_description": "hardware engineering job for the role Sales Specialist – Continuous Gas Analyzer / CEMS at Available in one of 5 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052814/Sales-Specialist-Continuous-Gas-Analyzer-CEMS",
-    "id": "abb-sales-specialist-continuous-gas-analyzer-cems-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Field Service Technician",
+    "job_title": "Sales Specialist",
     "job_city": "Remote",
     "job_state": "United States of America",
-    "job_posted_at": "4 days ago",
-    "job_description": "hardware engineering job for the role Field Service Technician at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046976/Field-Service-Technician",
-    "id": "abb-field-service-technician-remote"
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role Sales Specialist at Remote, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053629/Sales-Specialist",
+    "id": "abb-sales-specialist-remote"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician (West Region)",
+    "job_title": "Senior Field Service Technician",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "1 week ago",
+    "job_description": "hardware engineering job for the role Senior Field Service Technician at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00048313/Senior-Field-Service-Technician",
+    "id": "abb-senior-field-service-technician-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Data Center CoE - Sr. Field Service Technician",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "1 week ago",
+    "job_description": "hardware engineering job for the role Data Center CoE - Sr. Field Service Technician at Available in one of 51 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055351/Data-Center-CoE-Sr-Field-Service-Technician",
+    "id": "abb-data-center-coe-sr-field-service-technician-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Business Development Manager, Commercial End-users",
     "job_city": "Remote",
     "job_state": "United States of America",
-    "job_posted_at": "5 days ago",
-    "job_description": "hardware engineering job for the role Senior Field Service Technician (West Region) at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045452/Senior-Field-Service-Technician-West-Region",
-    "id": "abb-senior-field-service-technician-west-region-remote"
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role Business Development Manager, Commercial End-users at Remote, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052989/Business-Development-Manager-Commercial-End-users",
+    "id": "abb-business-development-manager-commercial-end-users-remote"
   },
   {
     "employer_name": "ABB",
@@ -241,16 +221,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Power Electronic Engineer SSCB Platform",
-    "job_city": "Bergamo",
-    "job_state": "Bergamo",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Power Electronic Engineer SSCB Platform at Bergamo, Bergamo, Italy",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045695/Power-Electronic-Engineer-SSCB-Platform",
-    "id": "abb-power-electronic-engineer-sscb-platform-bergamo"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "R&D Hardware Developer Power Electronics (f/m/d) for Mechatronic Systems",
     "job_city": "Eggelsberg",
     "job_state": "Upper Austria",
@@ -258,6 +228,16 @@
     "job_description": "hardware engineering job for the role R&D Hardware Developer Power Electronics (f/m/d) for Mechatronic Systems at Eggelsberg, Upper Austria, Austria",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052306/R-D-Hardware-Developer-Power-Electronics-f-m-d-for-Mechatronic-Systems",
     "id": "abb-r-d-hardware-developer-power-electronics-f-m-d-for-mechatronic-systems-eggelsberg"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Power Electronic Engineer SSCB Platform",
+    "job_city": "Bergamo",
+    "job_state": "Bergamo",
+    "job_posted_at": "1 week ago",
+    "job_description": "hardware engineering job for the role Power Electronic Engineer SSCB Platform at Bergamo, Bergamo, Italy",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045695/Power-Electronic-Engineer-SSCB-Platform",
+    "id": "abb-power-electronic-engineer-sscb-platform-bergamo"
   },
   {
     "employer_name": "ABB",
