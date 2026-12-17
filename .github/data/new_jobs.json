@@ -1,5 +1,35 @@
 [
   {
+    "employer_name": "Arm",
+    "job_title": "CPU Verification Software Engineer",
+    "job_city": "Austin",
+    "job_state": "Texas",
+    "job_posted_at": "Recently",
+    "job_description": "Hardware Engineering job for the role Senior CPU Verification Software Engineer at Austin, Texas",
+    "job_apply_link": "https://careers.arm.com/job/austin/senior-cpu-verification-software-engineer/33099/104721995136",
+    "id": "arm-cpu-verification-software-engineer-austin"
+  },
+  {
+    "employer_name": "Arm",
+    "job_title": "Engineer- Modelling",
+    "job_city": "Bengaluru",
+    "job_state": "India",
+    "job_posted_at": "Recently",
+    "job_description": "Hardware Engineering job for the role Senior Engineer- Modelling at Bengaluru, India, Noida, India",
+    "job_apply_link": "https://careers.arm.com/job/bengaluru/senior-engineer-modelling/33099/100747323856",
+    "id": "arm-engineer-modelling-bengaluru"
+  },
+  {
+    "employer_name": "Arm",
+    "job_title": "Engineer- memory compiler flow development",
+    "job_city": "Bengaluru",
+    "job_state": "India",
+    "job_posted_at": "Recently",
+    "job_description": "Hardware Engineering job for the role Senior Engineer- memory compiler flow development at Bengaluru, India",
+    "job_apply_link": "https://careers.arm.com/job/bengaluru/senior-engineer-memory-compiler-flow-development/33099/100795904976",
+    "id": "arm-engineer-memory-compiler-flow-development-bengaluru"
+  },
+  {
     "employer_name": "ABB",
     "job_title": "Digital Automation & Control Engineer",
     "job_city": "Multiple",
@@ -11,16 +41,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Senior Technical Business Developer – Grid Automation",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "6 days ago",
-    "job_description": "hardware engineering job for the role Senior Technical Business Developer – Grid Automation at Available in one of 183 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00039399/Senior-Technical-Business-Developer-Grid-Automation",
-    "id": "abb-senior-technical-business-developer-grid-automation-multiple"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Technical Design & Promotion Specialist",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -28,6 +48,16 @@
     "job_description": "hardware engineering job for the role Technical Design & Promotion Specialist at Available in one of 184 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053530/Technical-Design-Promotion-Specialist",
     "id": "abb-technical-design-promotion-specialist-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Senior Technical Business Developer – Grid Automation",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "6 days ago",
+    "job_description": "hardware engineering job for the role Senior Technical Business Developer – Grid Automation at Available in one of 183 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00039399/Senior-Technical-Business-Developer-Grid-Automation",
+    "id": "abb-senior-technical-business-developer-grid-automation-multiple"
   },
   {
     "employer_name": "ABB",
@@ -61,73 +91,43 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Field Service Technician",
-    "job_city": "Remote",
-    "job_state": "United States of America",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Field Service Technician at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046976/Field-Service-Technician",
-    "id": "abb-field-service-technician-remote"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician (West Region)",
-    "job_city": "Remote",
-    "job_state": "United States of America",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Senior Field Service Technician (West Region) at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045452/Senior-Field-Service-Technician-West-Region",
-    "id": "abb-senior-field-service-technician-west-region-remote"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician (West Region)",
+    "job_title": "Business Development Manager - Food and Beverage OEM",
     "job_city": "Multiple",
     "job_state": "Various",
     "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Senior Field Service Technician (West Region) at Available in one of 3 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045454/Senior-Field-Service-Technician-West-Region",
-    "id": "abb-senior-field-service-technician-west-region-multiple"
+    "job_description": "hardware engineering job for the role Business Development Manager - Food and Beverage OEM at Available in one of 47 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052291/Business-Development-Manager-Food-and-Beverage-OEM",
+    "id": "abb-business-development-manager-food-and-beverage-oem-multiple"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician",
+    "job_title": "Advanced Leak Detection Sales Specialist - Western Region",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role Senior Field Service Technician at Available in one of 5 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00048313/Senior-Field-Service-Technician",
-    "id": "abb-senior-field-service-technician-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Hardware Engineer",
-    "job_city": "Shanghai",
-    "job_state": "Shanghai",
     "job_posted_at": "6 days ago",
-    "job_description": "hardware engineering job for the role R&D Hardware Engineer at Shanghai, Shanghai, China",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055492/R-D-Hardware-Engineer",
-    "id": "abb-r-d-hardware-engineer-shanghai"
+    "job_description": "hardware engineering job for the role Advanced Leak Detection Sales Specialist - Western Region at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054666/Advanced-Leak-Detection-Sales-Specialist-Western-Region",
+    "id": "abb-advanced-leak-detection-sales-specialist-western-region-multiple"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Electronics Embedded Software Engineer",
-    "job_city": "Saint Neots",
-    "job_state": "Cambridgeshire",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Electronics Embedded Software Engineer at Saint Neots, Cambridgeshire, United Kingdom",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00050786/Electronics-Embedded-Software-Engineer",
-    "id": "abb-electronics-embedded-software-engineer-saint-neots"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Hardware Developer (f/m/d) – Functional Safety & Embedded Systems",
+    "job_title": "Sales Specialist – Continuous Gas Analyzer / CEMS",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role R&D Hardware Developer (f/m/d) – Functional Safety & Embedded Systems at Available in one of 2 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054882/R-D-Hardware-Developer-f-m-d-Functional-Safety-Embedded-Systems",
-    "id": "abb-r-d-hardware-developer-f-m-d-functional-safety-embedded-systems-multiple"
+    "job_posted_at": "6 days ago",
+    "job_description": "hardware engineering job for the role Sales Specialist – Continuous Gas Analyzer / CEMS at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052814/Sales-Specialist-Continuous-Gas-Analyzer-CEMS",
+    "id": "abb-sales-specialist-continuous-gas-analyzer-cems-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Service Director - West Region",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "3 days ago",
+    "job_description": "hardware engineering job for the role Service Director - West Region at Available in one of 7 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00056224/Service-Director-West-Region",
+    "id": "abb-service-director-west-region-multiple"
   },
   {
     "employer_name": "ABB",
@@ -178,6 +178,16 @@
     "job_description": "hardware engineering job for the role Electronics Hardware Engineer-Softstarter at Xinhui, Guangdong, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053639/Electronics-Hardware-Engineer-Softstarter",
     "id": "abb-electronics-hardware-engineer-softstarter-xinhui"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Apprentice Hardware Technician",
+    "job_city": "Saint Neots",
+    "job_state": "Cambridgeshire",
+    "job_posted_at": "Today",
+    "job_description": "hardware engineering job for the role Apprentice Hardware Technician at Saint Neots, Cambridgeshire, United Kingdom",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00056832/Apprentice-Hardware-Technician",
+    "id": "abb-apprentice-hardware-technician-saint-neots"
   },
   {
     "employer_name": "ABB",
@@ -401,6 +411,16 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "Associate Demand Field Service Technician",
+    "job_city": "Cleveland",
+    "job_state": "Ohio",
+    "job_posted_at": "6 days ago",
+    "job_description": "hardware engineering job for the role Associate Demand Field Service Technician at Cleveland, Ohio, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00037045/Associate-Demand-Field-Service-Technician",
+    "id": "abb-associate-demand-field-service-technician-cleveland"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Planning and Commissioning Engineer - Drive Systems (f/m/d)",
     "job_city": "Mannheim",
     "job_state": "Baden-Wurttemberg",
@@ -438,6 +458,16 @@
     "job_description": "hardware engineering job for the role Electrical Design Engineer for DCS Systems - Service Department at Wroclaw, Lower Silesian, Poland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054176/Electrical-Design-Engineer-for-DCS-Systems-Service-Department",
     "id": "abb-electrical-design-engineer-for-dcs-systems-service-department-wroclaw"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "QCS Field Service Technician -Spring Grove PA",
+    "job_city": "Remote",
+    "job_state": "United States of America",
+    "job_posted_at": "6 days ago",
+    "job_description": "hardware engineering job for the role QCS Field Service Technician -Spring Grove PA at Remote, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050777/QCS-Field-Service-Technician-Spring-Grove-PA",
+    "id": "abb-qcs-field-service-technician-spring-grove-pa-remote"
   },
   {
     "employer_name": "ABB",
@@ -640,53 +670,13 @@
     "id": "abb-r-d-power-system-control-engineer-richmond"
   },
   {
-    "employer_name": "MARVELL",
-    "job_title": "Engineer, Test Development (Advantest V93000 / V93K)",
-    "job_city": "Santa Clara",
-    "job_state": "CA",
-    "job_posted_at": "Posted Yesterday",
-    "job_description": "hardware engineering job for the role Principal Engineer, Test Development (Advantest V93000 / V93K) at Santa Clara, CA",
-    "job_apply_link": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Principal-Test-Development-Engineer_2604753?q=hardware+engineering&Country=bc33aa3152ec42d4995f4791a106ed09",
-    "id": "marvell-engineer-test-development-advantest-v93000-v93k-santa-clara"
-  },
-  {
-    "employer_name": "MARVELL",
-    "job_title": "Staff Test Development Engineer (V93000 / V93K)",
-    "job_city": "Santa Clara",
-    "job_state": "CA",
-    "job_posted_at": "Posted Yesterday",
-    "job_description": "hardware engineering job for the role Senior Staff Test Development Engineer (V93000 / V93K) at Santa Clara, CA",
-    "job_apply_link": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Sr-Staff-Test-Engineer_2604749?q=hardware+engineering&Country=bc33aa3152ec42d4995f4791a106ed09",
-    "id": "marvell-staff-test-development-engineer-v93000-v93k-santa-clara"
-  },
-  {
-    "employer_name": "MARVELL",
-    "job_title": "Engineer - Optics Reliability",
-    "job_city": "Santa Clara",
-    "job_state": "CA",
-    "job_posted_at": "Posted 3 Days Ago",
-    "job_description": "hardware engineering job for the role Staff Engineer - Optics Reliability at Santa Clara, CA",
-    "job_apply_link": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Staff-Engineer---Optics-Reliability_2605736?q=hardware+engineering&Country=bc33aa3152ec42d4995f4791a106ed09",
-    "id": "marvell-engineer-optics-reliability-santa-clara"
-  },
-  {
-    "employer_name": "MARVELL",
-    "job_title": "Validation and Hardware Design Engineer – High-Speed Ethernet SerDes and Retimers",
-    "job_city": "Santa Clara",
-    "job_state": "CA",
-    "job_posted_at": "Posted 3 Days Ago",
-    "job_description": "hardware engineering job for the role Principal Validation and Hardware Design Engineer – High-Speed Ethernet SerDes and Retimers at Santa Clara, CA",
-    "job_apply_link": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Principal-Validation-and-Hardware-Design-Engineer---High-Speed-Ethernet-SerDes-and-Retimers_2605491?q=hardware+engineering&Country=bc33aa3152ec42d4995f4791a106ed09",
-    "id": "marvell-validation-and-hardware-design-engineer-high-speed-ethernet-serdes-and-retimers-santa-clara"
-  },
-  {
-    "employer_name": "MARVELL",
-    "job_title": "Principal ATE Development Engineer (Advantest V93000 / Teradyne UltraFLEX)",
-    "job_city": "Irvine",
-    "job_state": "CA",
-    "job_posted_at": "Posted 3 Days Ago",
-    "job_description": "hardware engineering job for the role Senior Principal ATE Development Engineer (Advantest V93000 / Teradyne UltraFLEX) at Irvine, CA",
-    "job_apply_link": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Irvine-CA/Sr-Principal-Test-Engineer_2604689?q=hardware+engineering&Country=bc33aa3152ec42d4995f4791a106ed09",
-    "id": "marvell-principal-ate-development-engineer-advantest-v93000-teradyne-ultraflex-irvine"
+    "employer_name": "ABB",
+    "job_title": "Industrial Growth Leader",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "6 days ago",
+    "job_description": "hardware engineering job for the role Industrial Growth Leader at Available in one of 7 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054562/Industrial-Growth-Leader",
+    "id": "abb-industrial-growth-leader-multiple"
   }
 ]
