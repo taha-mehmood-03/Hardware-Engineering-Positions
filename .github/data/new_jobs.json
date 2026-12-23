@@ -1,16 +1,6 @@
 [
   {
     "employer_name": "ABB",
-    "job_title": "Account Manager",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 day ago",
-    "job_description": "hardware engineering job for the role Account Manager at Available in one of 184 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00057282/Account-Manager",
-    "id": "abb-account-manager-multiple"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Senior Technical Business Developer – Grid Automation",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -18,6 +8,16 @@
     "job_description": "hardware engineering job for the role Senior Technical Business Developer – Grid Automation at Available in one of 183 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00039399/Senior-Technical-Business-Developer-Grid-Automation",
     "id": "abb-senior-technical-business-developer-grid-automation-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Account Manager",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "1 day ago",
+    "job_description": "hardware engineering job for the role Account Manager at Available in one of 184 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00057282/Account-Manager",
+    "id": "abb-account-manager-multiple"
   },
   {
     "employer_name": "ABB",
@@ -41,16 +41,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Proposals Specialist – Industrial / EPC / Data Center",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role Proposals Specialist – Industrial / EPC / Data Center at Available in one of 183 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053198/Proposals-Specialist-Industrial-EPC-Data-Center",
-    "id": "abb-proposals-specialist-industrial-epc-data-center-multiple"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Business Development Manager, Transformers",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -61,13 +51,13 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Senior Technical Business Developer – Sub-transmission Products",
+    "job_title": "Proposals Specialist – Industrial / EPC / Data Center",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "2 days ago",
-    "job_description": "hardware engineering job for the role Senior Technical Business Developer – Sub-transmission Products at Available in one of 183 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00039388/Senior-Technical-Business-Developer-Sub-transmission-Products",
-    "id": "abb-senior-technical-business-developer-sub-transmission-products-multiple"
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Proposals Specialist – Industrial / EPC / Data Center at Available in one of 183 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053198/Proposals-Specialist-Industrial-EPC-Data-Center",
+    "id": "abb-proposals-specialist-industrial-epc-data-center-multiple"
   },
   {
     "employer_name": "ABB",
@@ -81,23 +71,123 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "HSE Specialist",
+    "job_title": "Senior Technical Business Developer – Sub-transmission Products",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role HSE Specialist at Available in one of 2 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00027738/HSE-Specialist",
-    "id": "abb-hse-specialist-multiple"
+    "job_posted_at": "2 days ago",
+    "job_description": "hardware engineering job for the role Senior Technical Business Developer – Sub-transmission Products at Available in one of 183 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00039388/Senior-Technical-Business-Developer-Sub-transmission-Products",
+    "id": "abb-senior-technical-business-developer-sub-transmission-products-multiple"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Service Director - West Region",
+    "job_title": "R&D Early Career Program (US) 2027 Cohort",
     "job_city": "Multiple",
     "job_state": "Various",
+    "job_posted_at": "4 weeks ago",
+    "job_description": "hardware engineering job for the role R&D Early Career Program (US) 2027 Cohort at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00047579/R-D-Early-Career-Program-US-2027-Cohort",
+    "id": "abb-r-d-early-career-program-us-2027-cohort-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "ELDS MV SWGR Production Operator 1st shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role ELDS MV SWGR Production Operator 1st shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00051468/ELDS-MV-SWGR-Production-Operator-1st-shift",
+    "id": "abb-elds-mv-swgr-production-operator-1st-shift-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "PLC Programming Specialist",
+    "job_city": "Ormond Beach",
+    "job_state": "Florida",
+    "job_posted_at": "1 years ago",
+    "job_description": "hardware engineering job for the role PLC Programming Specialist at Ormond Beach, Florida, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/96941112/PLC-Programming-Specialist",
+    "id": "abb-plc-programming-specialist-ormond-beach"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Senior Power Electronics Engineer - VFDs",
+    "job_city": "New Berlin",
+    "job_state": "Wisconsin",
+    "job_posted_at": "5 days ago",
+    "job_description": "hardware engineering job for the role Senior Power Electronics Engineer - VFDs at New Berlin, Wisconsin, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00046318/Senior-Power-Electronics-Engineer-VFDs",
+    "id": "abb-senior-power-electronics-engineer-vfds-new-berlin"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "R&D Sr. Engineer",
+    "job_city": "Medley",
+    "job_state": "Florida",
+    "job_posted_at": "1 day ago",
+    "job_description": "hardware engineering job for the role R&D Sr. Engineer at Medley, Florida, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052966/R-D-Sr-Engineer",
+    "id": "abb-r-d-sr-engineer-medley"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Drives Field Service Technician-WI",
+    "job_city": "Remote",
+    "job_state": "United States of America",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Drives Field Service Technician-WI at Remote, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045462/Drives-Field-Service-Technician-WI",
+    "id": "abb-drives-field-service-technician-wi-remote"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "IS Specialist - 3rd Shift",
+    "job_city": "Fort Smith",
+    "job_state": "Arkansas",
+    "job_posted_at": "2 days ago",
+    "job_description": "hardware engineering job for the role IS Specialist - 3rd Shift at Fort Smith, Arkansas, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055924/IS-Specialist-3rd-Shift",
+    "id": "abb-is-specialist-3rd-shift-fort-smith"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Associate Project Engineer",
+    "job_city": "Houston",
+    "job_state": "Texas",
     "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Service Director - West Region at Available in one of 7 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00056224/Service-Director-West-Region",
-    "id": "abb-service-director-west-region-multiple"
+    "job_description": "hardware engineering job for the role Associate Project Engineer at Houston, Texas, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050950/Associate-Project-Engineer",
+    "id": "abb-associate-project-engineer-houston"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Industrial Account Manager",
+    "job_city": "Houston",
+    "job_state": "Texas",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Industrial Account Manager at Houston, Texas, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055160/Industrial-Account-Manager",
+    "id": "abb-industrial-account-manager-houston"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Key Account Manager - EPC",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Key Account Manager - EPC at Available in one of 2 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054560/Key-Account-Manager-EPC",
+    "id": "abb-key-account-manager-epc-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "R&D Hardware Engineer",
+    "job_city": "Shanghai",
+    "job_state": "Shanghai",
+    "job_posted_at": "1 week ago",
+    "job_description": "hardware engineering job for the role R&D Hardware Engineer at Shanghai, Shanghai, China",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055492/R-D-Hardware-Engineer",
+    "id": "abb-r-d-hardware-engineer-shanghai"
   },
   {
     "employer_name": "ABB",
@@ -118,16 +208,6 @@
     "job_description": "hardware engineering job for the role R&D Hardware Developer (f/m/d) – Functional Safety & Embedded Systems at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054882/R-D-Hardware-Developer-f-m-d-Functional-Safety-Embedded-Systems",
     "id": "abb-r-d-hardware-developer-f-m-d-functional-safety-embedded-systems-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior R&D Electronics Engineer",
-    "job_city": "Raleigh",
-    "job_state": "North Carolina",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Senior R&D Electronics Engineer at Raleigh, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053234/Senior-R-D-Electronics-Engineer",
-    "id": "abb-senior-r-d-electronics-engineer-raleigh"
   },
   {
     "employer_name": "ABB",
@@ -191,16 +271,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "R&D Sr. Engineer",
-    "job_city": "Medley",
-    "job_state": "Florida",
-    "job_posted_at": "1 day ago",
-    "job_description": "hardware engineering job for the role R&D Sr. Engineer at Medley, Florida, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052966/R-D-Sr-Engineer",
-    "id": "abb-r-d-sr-engineer-medley"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Technical Sales Support Specialist",
     "job_city": "Jakarta",
     "job_state": "Jakarta Raya",
@@ -228,16 +298,6 @@
     "job_description": "hardware engineering job for the role Power Electronic Engineer SSCB Platform at Bergamo, Bergamo, Italy",
     "job_apply_link": "https://careers.abb/global/en/job/JR00045695/Power-Electronic-Engineer-SSCB-Platform",
     "id": "abb-power-electronic-engineer-sscb-platform-bergamo"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Senior Engineer",
-    "job_city": "Richmond",
-    "job_state": "Virginia",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role R&D Senior Engineer at Richmond, Virginia, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053926/R-D-Senior-Engineer",
-    "id": "abb-r-d-senior-engineer-richmond"
   },
   {
     "employer_name": "ABB",
@@ -321,16 +381,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Product Support Lead",
-    "job_city": "Alpharetta",
-    "job_state": "Georgia",
-    "job_posted_at": "2 days ago",
-    "job_description": "hardware engineering job for the role Product Support Lead at Alpharetta, Georgia, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00057235/Product-Support-Lead",
-    "id": "abb-product-support-lead-alpharetta"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Project Technical Engineer",
     "job_city": "Shanghai",
     "job_state": "Shanghai",
@@ -371,16 +421,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "PLC Programming Specialist",
-    "job_city": "Ormond Beach",
-    "job_state": "Florida",
-    "job_posted_at": "1 years ago",
-    "job_description": "hardware engineering job for the role PLC Programming Specialist at Ormond Beach, Florida, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/96941112/PLC-Programming-Specialist",
-    "id": "abb-plc-programming-specialist-ormond-beach"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Sales Specialist",
     "job_city": "Jinan",
     "job_state": "Shandong",
@@ -398,16 +438,6 @@
     "job_description": "hardware engineering job for the role Sales Specialist at Shanghai, Shanghai, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054582/Sales-Specialist",
     "id": "abb-sales-specialist-shanghai"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Associate Demand Field Service Technician",
-    "job_city": "Cleveland",
-    "job_state": "Ohio",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Associate Demand Field Service Technician at Cleveland, Ohio, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00037045/Associate-Demand-Field-Service-Technician",
-    "id": "abb-associate-demand-field-service-technician-cleveland"
   },
   {
     "employer_name": "ABB",
@@ -448,16 +478,6 @@
     "job_description": "hardware engineering job for the role Junior Test Engineer at Estonia",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054281/Junior-Test-Engineer",
     "id": "abb-junior-test-engineer-estonia"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "QCS Field Service Technician -Spring Grove PA",
-    "job_city": "Remote",
-    "job_state": "United States of America",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role QCS Field Service Technician -Spring Grove PA at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00050777/QCS-Field-Service-Technician-Spring-Grove-PA",
-    "id": "abb-qcs-field-service-technician-spring-grove-pa-remote"
   },
   {
     "employer_name": "ABB",
@@ -678,35 +698,5 @@
     "job_description": "hardware engineering job for the role 供应商质量经理 at Beijing, Beijing, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00046607/供应商质量经理",
     "id": "abb--beijing"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Power Electronics Scientist",
-    "job_city": "Raleigh",
-    "job_state": "North Carolina",
-    "job_posted_at": "1 day ago",
-    "job_description": "hardware engineering job for the role Power Electronics Scientist at Raleigh, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046300/Power-Electronics-Scientist",
-    "id": "abb-power-electronics-scientist-raleigh"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Power System Control Engineer",
-    "job_city": "Richmond",
-    "job_state": "Virginia",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role R&D Power System Control Engineer at Richmond, Virginia, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047750/R-D-Power-System-Control-Engineer",
-    "id": "abb-r-d-power-system-control-engineer-richmond"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Industrial Growth Leader",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Industrial Growth Leader at Available in one of 7 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054562/Industrial-Growth-Leader",
-    "id": "abb-industrial-growth-leader-multiple"
   }
 ]
