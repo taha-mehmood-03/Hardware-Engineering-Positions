@@ -1,43 +1,23 @@
 [
   {
-    "employer_name": "Micron",
-    "job_title": "New College Grad - Engineer, Advanced Packaging Development - Design Enablement & Layout",
-    "job_city": "Boise",
-    "job_state": "Idaho",
-    "job_posted_at": "Posted a day ago",
-    "job_description": "hardware engineering job for the role New College Grad - Engineer, Advanced Packaging Development - Design Enablement & Layout at Boise, Idaho, United States of America",
-    "job_apply_link": "https://careers.micron.com/careers/job/45878935",
-    "id": "micron-new-college-grad-engineer-advanced-packaging-development-design-enablement-layout-boise"
+    "employer_name": "ABB",
+    "job_title": "Technical Design & Promotion Specialist",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "1 week ago",
+    "job_description": "hardware engineering job for the role Technical Design & Promotion Specialist at Available in one of 184 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053530/Technical-Design-Promotion-Specialist",
+    "id": "abb-technical-design-promotion-specialist-multiple"
   },
   {
-    "employer_name": "IBM",
-    "job_title": "Confluent - Staff Software Developer",
-    "job_city": "Multiple Cities",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Confluent - Staff Software Developer at ProfessionalMultiple Cities",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149520&source=WEB_Search_NA",
-    "id": "ibm-confluent-staff-software-developer-multiple-cities"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Application Architect-Cloud Data Modernization",
-    "job_city": "Denver",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Application Architect-Cloud Data Modernization at ProfessionalDenver, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=145015&source=WEB_Search_NA",
-    "id": "ibm-application-architect-cloud-data-modernization-denver"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Application Architect-IBM Cloud Migration",
-    "job_city": "Denver",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Hardware Engineering job for the role Application Architect-IBM Cloud Migration at ProfessionalDenver, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=145053&source=WEB_Search_NA",
-    "id": "ibm-application-architect-ibm-cloud-migration-denver"
+    "employer_name": "ABB",
+    "job_title": "Digital Automation & Control Engineer",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "1 week ago",
+    "job_description": "hardware engineering job for the role Digital Automation & Control Engineer at Available in one of 184 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053582/Digital-Automation-Control-Engineer",
+    "id": "abb-digital-automation-control-engineer-multiple"
   },
   {
     "employer_name": "ABB",
@@ -51,16 +31,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Technical Design & Promotion Specialist",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Technical Design & Promotion Specialist at Available in one of 184 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053530/Technical-Design-Promotion-Specialist",
-    "id": "abb-technical-design-promotion-specialist-multiple"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Account Manager",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -68,16 +38,6 @@
     "job_description": "hardware engineering job for the role Account Manager at Available in one of 184 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00057282/Account-Manager",
     "id": "abb-account-manager-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Digital Automation & Control Engineer",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Digital Automation & Control Engineer at Available in one of 184 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053582/Digital-Automation-Control-Engineer",
-    "id": "abb-digital-automation-control-engineer-multiple"
   },
   {
     "employer_name": "ABB",
@@ -121,33 +81,103 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Field Service Technician",
-    "job_city": "Remote",
-    "job_state": "United States of America",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role Field Service Technician at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046976/Field-Service-Technician",
-    "id": "abb-field-service-technician-remote"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician (West Region)",
-    "job_city": "Remote",
-    "job_state": "United States of America",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role Senior Field Service Technician (West Region) at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045452/Senior-Field-Service-Technician-West-Region",
-    "id": "abb-senior-field-service-technician-west-region-remote"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Industrial Growth Leader",
+    "job_title": "R&D Early Career Program (US) 2027 Cohort",
     "job_city": "Multiple",
     "job_state": "Various",
+    "job_posted_at": "4 weeks ago",
+    "job_description": "hardware engineering job for the role R&D Early Career Program (US) 2027 Cohort at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00047579/R-D-Early-Career-Program-US-2027-Cohort",
+    "id": "abb-r-d-early-career-program-us-2027-cohort-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "ELDS MV SWGR Production Operator 1st shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role ELDS MV SWGR Production Operator 1st shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00051468/ELDS-MV-SWGR-Production-Operator-1st-shift",
+    "id": "abb-elds-mv-swgr-production-operator-1st-shift-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "PLC Programming Specialist",
+    "job_city": "Ormond Beach",
+    "job_state": "Florida",
+    "job_posted_at": "1 years ago",
+    "job_description": "hardware engineering job for the role PLC Programming Specialist at Ormond Beach, Florida, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/96941112/PLC-Programming-Specialist",
+    "id": "abb-plc-programming-specialist-ormond-beach"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Senior Power Electronics Engineer - VFDs",
+    "job_city": "New Berlin",
+    "job_state": "Wisconsin",
+    "job_posted_at": "6 days ago",
+    "job_description": "hardware engineering job for the role Senior Power Electronics Engineer - VFDs at New Berlin, Wisconsin, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00046318/Senior-Power-Electronics-Engineer-VFDs",
+    "id": "abb-senior-power-electronics-engineer-vfds-new-berlin"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "R&D Sr. Engineer",
+    "job_city": "Medley",
+    "job_state": "Florida",
+    "job_posted_at": "2 days ago",
+    "job_description": "hardware engineering job for the role R&D Sr. Engineer at Medley, Florida, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052966/R-D-Sr-Engineer",
+    "id": "abb-r-d-sr-engineer-medley"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Drives Field Service Technician-WI",
+    "job_city": "Remote",
+    "job_state": "United States of America",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Drives Field Service Technician-WI at Remote, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045462/Drives-Field-Service-Technician-WI",
+    "id": "abb-drives-field-service-technician-wi-remote"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "IS Specialist - 3rd Shift",
+    "job_city": "Fort Smith",
+    "job_state": "Arkansas",
+    "job_posted_at": "3 days ago",
+    "job_description": "hardware engineering job for the role IS Specialist - 3rd Shift at Fort Smith, Arkansas, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055924/IS-Specialist-3rd-Shift",
+    "id": "abb-is-specialist-3rd-shift-fort-smith"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Associate Project Engineer",
+    "job_city": "Houston",
+    "job_state": "Texas",
     "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Industrial Growth Leader at Available in one of 7 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054562/Industrial-Growth-Leader",
-    "id": "abb-industrial-growth-leader-multiple"
+    "job_description": "hardware engineering job for the role Associate Project Engineer at Houston, Texas, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050950/Associate-Project-Engineer",
+    "id": "abb-associate-project-engineer-houston"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Industrial Account Manager",
+    "job_city": "Houston",
+    "job_state": "Texas",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Industrial Account Manager at Houston, Texas, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055160/Industrial-Account-Manager",
+    "id": "abb-industrial-account-manager-houston"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Key Account Manager - EPC",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Key Account Manager - EPC at Available in one of 2 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054560/Key-Account-Manager-EPC",
+    "id": "abb-key-account-manager-epc-multiple"
   },
   {
     "employer_name": "ABB",
@@ -178,16 +208,6 @@
     "job_description": "hardware engineering job for the role R&D Hardware Developer (f/m/d) – Functional Safety & Embedded Systems at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054882/R-D-Hardware-Developer-f-m-d-Functional-Safety-Embedded-Systems",
     "id": "abb-r-d-hardware-developer-f-m-d-functional-safety-embedded-systems-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior R&D Electronics Engineer",
-    "job_city": "Raleigh",
-    "job_state": "North Carolina",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Senior R&D Electronics Engineer at Raleigh, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053234/Senior-R-D-Electronics-Engineer",
-    "id": "abb-senior-r-d-electronics-engineer-raleigh"
   },
   {
     "employer_name": "ABB",
@@ -241,26 +261,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Robotics Technical IT/ IS Support Specialist",
-    "job_city": "Sesto San Giovanni",
-    "job_state": "Milano",
-    "job_posted_at": "4 weeks ago",
-    "job_description": "hardware engineering job for the role Robotics Technical IT/ IS Support Specialist at Sesto San Giovanni, Milano, Italy",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052443/Robotics-Technical-IT-IS-Support-Specialist",
-    "id": "abb-robotics-technical-it-is-support-specialist-sesto-san-giovanni"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Sr. Engineer",
-    "job_city": "Medley",
-    "job_state": "Florida",
-    "job_posted_at": "2 days ago",
-    "job_description": "hardware engineering job for the role R&D Sr. Engineer at Medley, Florida, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052966/R-D-Sr-Engineer",
-    "id": "abb-r-d-sr-engineer-medley"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Technical Sales Support Specialist",
     "job_city": "Jakarta",
     "job_state": "Jakarta Raya",
@@ -288,16 +288,6 @@
     "job_description": "hardware engineering job for the role Power Electronic Engineer SSCB Platform at Bergamo, Bergamo, Italy",
     "job_apply_link": "https://careers.abb/global/en/job/JR00045695/Power-Electronic-Engineer-SSCB-Platform",
     "id": "abb-power-electronic-engineer-sscb-platform-bergamo"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Senior Engineer",
-    "job_city": "Richmond",
-    "job_state": "Virginia",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role R&D Senior Engineer at Richmond, Virginia, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053926/R-D-Senior-Engineer",
-    "id": "abb-r-d-senior-engineer-richmond"
   },
   {
     "employer_name": "ABB",
@@ -381,16 +371,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Product Support Lead",
-    "job_city": "Alpharetta",
-    "job_state": "Georgia",
-    "job_posted_at": "3 days ago",
-    "job_description": "hardware engineering job for the role Product Support Lead at Alpharetta, Georgia, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00057235/Product-Support-Lead",
-    "id": "abb-product-support-lead-alpharetta"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Project Technical Engineer",
     "job_city": "Shanghai",
     "job_state": "Shanghai",
@@ -411,16 +391,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Account Manager to B&R Industrial Automation",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "4 weeks ago",
-    "job_description": "hardware engineering job for the role Account Manager to B&R Industrial Automation at Available in one of 2 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052888/Account-Manager-to-B-R-Industrial-Automation",
-    "id": "abb-account-manager-to-b-r-industrial-automation-multiple"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Trainee/Project Support - Talent Pool",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -428,16 +398,6 @@
     "job_description": "hardware engineering job for the role Trainee/Project Support - Talent Pool at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00025610/Trainee-Project-Support-Talent-Pool",
     "id": "abb-trainee-project-support-talent-pool-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "PLC Programming Specialist",
-    "job_city": "Ormond Beach",
-    "job_state": "Florida",
-    "job_posted_at": "1 years ago",
-    "job_description": "hardware engineering job for the role PLC Programming Specialist at Ormond Beach, Florida, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/96941112/PLC-Programming-Specialist",
-    "id": "abb-plc-programming-specialist-ormond-beach"
   },
   {
     "employer_name": "ABB",
@@ -558,16 +518,6 @@
     "job_description": "hardware engineering job for the role Segment Marketing at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00045197/Segment-Marketing",
     "id": "abb-segment-marketing-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Technical Support and Operations Manager for Europe",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "4 weeks ago",
-    "job_description": "hardware engineering job for the role Technical Support and Operations Manager for Europe at Available in one of 5 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053792/Technical-Support-and-Operations-Manager-for-Europe",
-    "id": "abb-technical-support-and-operations-manager-for-europe-multiple"
   },
   {
     "employer_name": "ABB",
@@ -738,95 +688,5 @@
     "job_description": "hardware engineering job for the role 供应商质量经理 at Beijing, Beijing, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00046607/供应商质量经理",
     "id": "abb--beijing"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Power Electronics Scientist",
-    "job_city": "Raleigh",
-    "job_state": "North Carolina",
-    "job_posted_at": "2 days ago",
-    "job_description": "hardware engineering job for the role Power Electronics Scientist at Raleigh, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046300/Power-Electronics-Scientist",
-    "id": "abb-power-electronics-scientist-raleigh"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Power System Control Engineer",
-    "job_city": "Richmond",
-    "job_state": "Virginia",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role R&D Power System Control Engineer at Richmond, Virginia, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047750/R-D-Power-System-Control-Engineer",
-    "id": "abb-r-d-power-system-control-engineer-richmond"
-  },
-  {
-    "employer_name": "MARVELL",
-    "job_title": "Engineer - Power System and PCB Design",
-    "job_city": "Santa Clara",
-    "job_state": "CA",
-    "job_posted_at": "Posted Yesterday",
-    "job_description": "hardware engineering job for the role Principal Engineer - Power System and PCB Design at Santa Clara, CA",
-    "job_apply_link": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Principal-Engineer---Power-System-and-PCB-Design_2605786?q=hardware+engineering&Country=bc33aa3152ec42d4995f4791a106ed09",
-    "id": "marvell-engineer-power-system-and-pcb-design-santa-clara"
-  },
-  {
-    "employer_name": "MARVELL",
-    "job_title": "Staff Validation Engineer (Hardware & Silicon Validation for SerDes and Retimers)",
-    "job_city": "Santa Clara",
-    "job_state": "CA",
-    "job_posted_at": "Posted Yesterday",
-    "job_description": "hardware engineering job for the role Senior Staff Validation Engineer (Hardware & Silicon Validation for SerDes and Retimers) at Santa Clara, CA",
-    "job_apply_link": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Senior-Staff-Validation-Engineer--Hardware---Silicon-Validation-for-SerDes-and-Retimers-_2605823?q=hardware+engineering&Country=bc33aa3152ec42d4995f4791a106ed09",
-    "id": "marvell-staff-validation-engineer-hardware-silicon-validation-for-serdes-and-retimers-santa-clara"
-  },
-  {
-    "employer_name": "MARVELL",
-    "job_title": "Staff Validation Engineer - High-Speed Board-Level Design and Signal Integrity Implementation",
-    "job_city": "Santa Clara",
-    "job_state": "CA",
-    "job_posted_at": "Posted Yesterday",
-    "job_description": "hardware engineering job for the role Senior Staff Validation Engineer - High-Speed Board-Level Design and Signal Integrity Implementation at Santa Clara, CA",
-    "job_apply_link": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Senior-Staff-Validation-Engineer---High-Speed-Board-Level-Design-and-Signal-Integrity-Implementation_2605822?q=hardware+engineering&Country=bc33aa3152ec42d4995f4791a106ed09",
-    "id": "marvell-staff-validation-engineer-high-speed-board-level-design-and-signal-integrity-implementation-santa-clara"
-  },
-  {
-    "employer_name": "MARVELL",
-    "job_title": "Systems Applications Engineer",
-    "job_city": "Santa Clara",
-    "job_state": "CA",
-    "job_posted_at": "Posted 2 Days Ago",
-    "job_description": "hardware engineering job for the role Principal Systems Applications Engineer at Santa Clara, CA",
-    "job_apply_link": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Principal-Systems-Applications-Engineer_2605787?q=hardware+engineering&Country=bc33aa3152ec42d4995f4791a106ed09",
-    "id": "marvell-systems-applications-engineer-santa-clara"
-  },
-  {
-    "employer_name": "MARVELL",
-    "job_title": "Engineer, Applications -  CPO/NPO (Cloud Optics)",
-    "job_city": "Santa Clara",
-    "job_state": "CA",
-    "job_posted_at": "Posted 3 Days Ago",
-    "job_description": "hardware engineering job for the role Principal Engineer, Applications -  CPO/NPO (Cloud Optics) at Santa Clara, CA",
-    "job_apply_link": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Principal-Engineer--Applications----CPO-NPO--Cloud-Optics-_2605696?q=hardware+engineering&Country=bc33aa3152ec42d4995f4791a106ed09",
-    "id": "marvell-engineer-applications-cpo-npo-cloud-optics-santa-clara"
-  },
-  {
-    "employer_name": "MARVELL",
-    "job_title": "Application Engineer - High-Speed SerDes",
-    "job_city": "Santa Clara",
-    "job_state": "CA",
-    "job_posted_at": "Posted 3 Days Ago",
-    "job_description": "hardware engineering job for the role Staff Application Engineer - High-Speed SerDes at Santa Clara, CA",
-    "job_apply_link": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Staff-Application-Engineer---High-Speed-SerDes_2605633?q=hardware+engineering&Country=bc33aa3152ec42d4995f4791a106ed09",
-    "id": "marvell-application-engineer-high-speed-serdes-santa-clara"
-  },
-  {
-    "employer_name": "MARVELL",
-    "job_title": "Applications Engineer - High-Speed SerDes",
-    "job_city": "Santa Clara",
-    "job_state": "CA",
-    "job_posted_at": "Posted 3 Days Ago",
-    "job_description": "hardware engineering job for the role Principal Applications Engineer - High-Speed SerDes at Santa Clara, CA",
-    "job_apply_link": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Principal-Applications-Engineer---High-Speed-SerDes_2605630?q=hardware+engineering&Country=bc33aa3152ec42d4995f4791a106ed09",
-    "id": "marvell-applications-engineer-high-speed-serdes-santa-clara"
   }
 ]
