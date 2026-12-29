@@ -1,23 +1,13 @@
 [
   {
-    "employer_name": "ABB",
-    "job_title": "Technical Design & Promotion Specialist",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role Technical Design & Promotion Specialist at Available in one of 184 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053530/Technical-Design-Promotion-Specialist",
-    "id": "abb-technical-design-promotion-specialist-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior Technical Business Developer – Grid Automation",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role Senior Technical Business Developer – Grid Automation at Available in one of 183 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00039399/Senior-Technical-Business-Developer-Grid-Automation",
-    "id": "abb-senior-technical-business-developer-grid-automation-multiple"
+    "employer_name": "Google",
+    "job_title": "Senior SoC DFT Engineer",
+    "job_city": "Sunnyvale",
+    "job_state": "CA",
+    "job_posted_at": "Recently",
+    "job_description": "19 Category: Hardware Engineering. Level: corporate_fareGoogle. Posted: Recently. Full Title: Senior SoC DFT Engineer",
+    "job_apply_link": "https://www.google.com/about/careers/applications/jobs/results/83202163689300678-senior-soc-dft-engineer?q=%22Hardware+Engineering%22&location=United+States&target_level=INTERN_AND_APPRENTICE&target_level=EARLY&target_level=ADVANCED&target_level=MID&degree=MASTERS&degree=ASSOCIATE&degree=BACHELORS&employment_type=TEMPORARY&employment_type=INTERN&employment_type=PART_TIME&employment_type=FULL_TIME",
+    "id": "google-senior-soc-dft-engineer-sunnyvale"
   },
   {
     "employer_name": "ABB",
@@ -31,6 +21,16 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "Technical Design & Promotion Specialist",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Technical Design & Promotion Specialist at Available in one of 184 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053530/Technical-Design-Promotion-Specialist",
+    "id": "abb-technical-design-promotion-specialist-multiple"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Account Manager",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -38,6 +38,16 @@
     "job_description": "hardware engineering job for the role Account Manager at Available in one of 184 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00057282/Account-Manager",
     "id": "abb-account-manager-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Senior Technical Business Developer – Grid Automation",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Senior Technical Business Developer – Grid Automation at Available in one of 183 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00039399/Senior-Technical-Business-Developer-Grid-Automation",
+    "id": "abb-senior-technical-business-developer-grid-automation-multiple"
   },
   {
     "employer_name": "ABB",
@@ -91,13 +101,13 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Gas Insulated Switchgear Commissioning Engineer",
+    "job_title": "Senior Field Service Technician (West Region)",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role Gas Insulated Switchgear Commissioning Engineer at Available in one of 52 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049613/Gas-Insulated-Switchgear-Commissioning-Engineer",
-    "id": "abb-gas-insulated-switchgear-commissioning-engineer-multiple"
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role Senior Field Service Technician (West Region) at Available in one of 3 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00045454/Senior-Field-Service-Technician-West-Region",
+    "id": "abb-senior-field-service-technician-west-region-multiple"
   },
   {
     "employer_name": "ABB",
@@ -368,6 +378,16 @@
     "job_description": "hardware engineering job for the role Sales Specialist at Shanghai, Shanghai, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054582/Sales-Specialist",
     "id": "abb-sales-specialist-shanghai"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Production Engineering Specialist",
+    "job_city": "Beijing",
+    "job_state": "Beijing",
+    "job_posted_at": "Today",
+    "job_description": "hardware engineering job for the role Production Engineering Specialist at Beijing, Beijing, China",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00057624/Production-Engineering-Specialist",
+    "id": "abb-production-engineering-specialist-beijing"
   },
   {
     "employer_name": "ABB",
