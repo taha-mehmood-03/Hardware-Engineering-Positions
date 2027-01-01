@@ -1,83 +1,103 @@
 [
   {
     "employer_name": "ABB",
-    "job_title": "Data Center CoE - Sr. Field Service Technician",
+    "job_title": "Space & Defense Systems (SDS) Manager – Business Execution & Engineering Operations",
+    "job_city": "Quebec",
+    "job_state": "Quebec",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Space & Defense Systems (SDS) Manager – Business Execution & Engineering Operations at Quebec, Quebec, Canada",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00041656/Space-Defense-Systems-SDS-Manager-Business-Execution-Engineering-Operations",
+    "id": "abb-space-defense-systems-sds-manager-business-execution-engineering-operations-quebec"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Procurement Specialist - Space & Defense Systems",
+    "job_city": "Quebec",
+    "job_state": "Quebec",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Procurement Specialist - Space & Defense Systems at Quebec, Quebec, Canada",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055753/Procurement-Specialist-Space-Defense-Systems",
+    "id": "abb-procurement-specialist-space-defense-systems-quebec"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Production Supervisor",
+    "job_city": "Quebec",
+    "job_state": "Quebec",
+    "job_posted_at": "4 weeks ago",
+    "job_description": "hardware engineering job for the role Production Supervisor at Quebec, Quebec, Canada",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00046132/Production-Supervisor",
+    "id": "abb-production-supervisor-quebec"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Human Resources Advisor (6 months)",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role Human Resources Advisor (6 months) at Available in one of 2 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055736/Human-Resources-Advisor-6-months",
+    "id": "abb-human-resources-advisor-6-months-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Product Specialist",
+    "job_city": "Saint-Jean-sur-Richelieu",
+    "job_state": "Quebec",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Product Specialist at Saint-Jean-sur-Richelieu, Quebec, Canada",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053331/Product-Specialist",
+    "id": "abb-product-specialist-saint-jean-sur-richelieu"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Sales Engineer - Modernization",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role Sales Engineer - Modernization at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054927/Sales-Engineer-Modernization",
+    "id": "abb-sales-engineer-modernization-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Product Specialist",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Product Specialist at Available in one of 2 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053519/Product-Specialist",
+    "id": "abb-product-specialist-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "eMine Electrification Engineer",
     "job_city": "Multiple",
     "job_state": "Various",
     "job_posted_at": "4 weeks ago",
-    "job_description": "hardware engineering job for the role Data Center CoE - Sr. Field Service Technician at Available in one of 51 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055351/Data-Center-CoE-Sr-Field-Service-Technician",
-    "id": "abb-data-center-coe-sr-field-service-technician-multiple"
+    "job_description": "hardware engineering job for the role eMine Electrification Engineer at Available in one of 2 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00051506/eMine-Electrification-Engineer",
+    "id": "abb-emine-electrification-engineer-multiple"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Technical Design & Promotion Specialist",
+    "job_title": "Segment Sales Manager – HVACR",
     "job_city": "Multiple",
     "job_state": "Various",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role Segment Sales Manager – HVACR at Available in one of 2 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055307/Segment-Sales-Manager-HVACR",
+    "id": "abb-segment-sales-manager-hvacr-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Hoisting Project Engineer",
+    "job_city": "Saint-Laurent",
+    "job_state": "Quebec",
     "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role Technical Design & Promotion Specialist at Available in one of 184 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053530/Technical-Design-Promotion-Specialist",
-    "id": "abb-technical-design-promotion-specialist-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Digital Automation & Control Engineer",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role Digital Automation & Control Engineer at Available in one of 184 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053582/Digital-Automation-Control-Engineer",
-    "id": "abb-digital-automation-control-engineer-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior Technical Business Developer – Sub-transmission Products",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "hardware engineering job for the role Senior Technical Business Developer – Sub-transmission Products at Available in one of 183 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00039388/Senior-Technical-Business-Developer-Sub-transmission-Products",
-    "id": "abb-senior-technical-business-developer-sub-transmission-products-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Data Center COE Service Site Manager",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "4 days ago",
-    "job_description": "hardware engineering job for the role Data Center COE Service Site Manager at Available in one of 51 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00057143/Data-Center-COE-Service-Site-Manager",
-    "id": "abb-data-center-coe-service-site-manager-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician",
-    "job_city": "Remote",
-    "job_state": "United States of America",
-    "job_posted_at": "10 months ago",
-    "job_description": "hardware engineering job for the role Senior Field Service Technician at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00025050/Senior-Field-Service-Technician",
-    "id": "abb-senior-field-service-technician-remote"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Field Service Technician",
-    "job_city": "Remote",
-    "job_state": "United States of America",
-    "job_posted_at": "11 months ago",
-    "job_description": "hardware engineering job for the role Field Service Technician at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00020765/Field-Service-Technician",
-    "id": "abb-field-service-technician-remote"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Sales Specialist (St. Louis, MO)",
-    "job_city": "Remote",
-    "job_state": "United States of America",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "hardware engineering job for the role Sales Specialist (St. Louis, MO) at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055901/Sales-Specialist-St-Louis-MO",
-    "id": "abb-sales-specialist-st-louis-mo-remote"
+    "job_description": "hardware engineering job for the role Hoisting Project Engineer at Saint-Laurent, Quebec, Canada",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053185/Hoisting-Project-Engineer",
+    "id": "abb-hoisting-project-engineer-saint-laurent"
   },
   {
     "employer_name": "ABB",
@@ -101,23 +121,13 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Industrial Growth Leader",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Industrial Growth Leader at Available in one of 7 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054562/Industrial-Growth-Leader",
-    "id": "abb-industrial-growth-leader-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Proposals Specialist – Industrial / EPC / Data Center",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Proposals Specialist – Industrial / EPC / Data Center at Available in one of 183 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053198/Proposals-Specialist-Industrial-EPC-Data-Center",
-    "id": "abb-proposals-specialist-industrial-epc-data-center-multiple"
+    "job_title": "Associate Project Engineer",
+    "job_city": "Houston",
+    "job_state": "Texas",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Associate Project Engineer at Houston, Texas, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050950/Associate-Project-Engineer",
+    "id": "abb-associate-project-engineer-houston"
   },
   {
     "employer_name": "ABB",
@@ -128,6 +138,16 @@
     "job_description": "hardware engineering job for the role Product Development Process Expert (f/m/d) at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00043672/Product-Development-Process-Expert-f-m-d",
     "id": "abb-product-development-process-expert-f-m-d-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Key Account Manager - EPC",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role Key Account Manager - EPC at Available in one of 2 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054560/Key-Account-Manager-EPC",
+    "id": "abb-key-account-manager-epc-multiple"
   },
   {
     "employer_name": "ABB",
