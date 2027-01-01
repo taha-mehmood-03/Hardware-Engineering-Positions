@@ -21,16 +21,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Production Supervisor",
-    "job_city": "Quebec",
-    "job_state": "Quebec",
-    "job_posted_at": "4 weeks ago",
-    "job_description": "hardware engineering job for the role Production Supervisor at Quebec, Quebec, Canada",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046132/Production-Supervisor",
-    "id": "abb-production-supervisor-quebec"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Human Resources Advisor (6 months)",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -101,6 +91,16 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "Procurement Specialist",
+    "job_city": "Saint-Laurent",
+    "job_state": "Quebec",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "hardware engineering job for the role Procurement Specialist at Saint-Laurent, Quebec, Canada",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055908/Procurement-Specialist",
+    "id": "abb-procurement-specialist-saint-laurent"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "PLC Programming Specialist",
     "job_city": "Ormond Beach",
     "job_state": "Florida",
@@ -108,6 +108,16 @@
     "job_description": "hardware engineering job for the role PLC Programming Specialist at Ormond Beach, Florida, United States of America",
     "job_apply_link": "https://careers.abb/global/en/job/96941112/PLC-Programming-Specialist",
     "id": "abb-plc-programming-specialist-ormond-beach"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Key Account Manager - EPC",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "hardware engineering job for the role Key Account Manager - EPC at Available in one of 2 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054560/Key-Account-Manager-EPC",
+    "id": "abb-key-account-manager-epc-multiple"
   },
   {
     "employer_name": "ABB",
@@ -138,16 +148,6 @@
     "job_description": "hardware engineering job for the role Product Development Process Expert (f/m/d) at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00043672/Product-Development-Process-Expert-f-m-d",
     "id": "abb-product-development-process-expert-f-m-d-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Key Account Manager - EPC",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "hardware engineering job for the role Key Account Manager - EPC at Available in one of 2 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054560/Key-Account-Manager-EPC",
-    "id": "abb-key-account-manager-epc-multiple"
   },
   {
     "employer_name": "ABB",
@@ -358,16 +358,6 @@
     "job_description": "hardware engineering job for the role Project Lead Engineer Automation - Cement branch (m/f/d) at Cottbus, Brandenburg, Germany",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054909/Project-Lead-Engineer-Automation-Cement-branch-m-f-d",
     "id": "abb-project-lead-engineer-automation-cement-branch-m-f-d-cottbus"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "AI Product Development Architect",
-    "job_city": "Sarajevo",
-    "job_state": "Bosnia and Herzegovina",
-    "job_posted_at": "4 weeks ago",
-    "job_description": "hardware engineering job for the role AI Product Development Architect at Sarajevo, Bosnia and Herzegovina",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053881/AI-Product-Development-Architect",
-    "id": "abb-ai-product-development-architect-sarajevo"
   },
   {
     "employer_name": "ABB",
